@@ -1,0 +1,2 @@
+body{font-family:system-ui,sans-serif;margin:10px;font-size:14px}label{display:block;margin:6px 0}
+input:not([type=checkbox]),textarea{width:100%;box-sizing:border-box}textarea{min-height:110px}button{margin:4px 0}

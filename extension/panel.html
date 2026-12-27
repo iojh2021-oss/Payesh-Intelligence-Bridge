@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>PIB Bridge</title><link rel="stylesheet" href="panel.css"></head>
+<body>
+<h1>PIB Browser Bridge</h1>
+<label><input type="checkbox" id="consent"> شرایط استفادهٔ این سایت را خوانده‌ام و خودکارسازی مرورگر را مجاز می‌داند.</label>
+<label>آدرس سایت چت<input id="site" dir="ltr" placeholder="https://"></label>
+<button id="connect">اتصال به تب فعلی</button>
+<p id="tab">متصل نیست</p>
+<details open><summary>Selectorها (CSS)</summary>
+<label>ورودی پیام<input id="input" dir="ltr"></label>
+<label>دکمه ارسال<input id="send" dir="ltr"></label>
+<label>بلوک پاسخ<input id="response" dir="ltr"></label>
+<label>نشانهٔ «در حال تولید» (اختیاری)<input id="busy" dir="ltr"></label>
+<label>پیام خطا (اختیاری)<input id="error" dir="ltr"></label>
+</details>
+<button id="health">تست سلامت</button>
+<label>task_id<input id="task" dir="ltr"></label>
+<label>متن پیام<textarea id="prompt" dir="auto"></textarea></label>
+<button id="go">ارسال (با تأیید)</button> <button id="stop">توقف فوری</button>
+<p id="status" role="status"></p>
+<textarea id="answer" dir="auto" readonly></textarea>
+<button id="export" disabled>دانلود رکورد JSON</button>
+<script src="panel.js"></script>
+</body></html>

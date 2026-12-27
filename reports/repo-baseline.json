@@ -1,0 +1,906 @@
+{
+  "snapshot": {
+    "schema": 1,
+    "taken_at": "2026-12-27T00:43:15.792Z",
+    "source": "https://github.com/iojh2021-oss/payesh",
+    "main": {
+      "branch": "main",
+      "sha": "8c453fffa2b76f6e25dc27404802489efdfab7df",
+      "date": "2026-12-27T03:16:19+03:30",
+      "subject": "Add rule-based database review [skip ci]"
+    },
+    "db": {
+      "branch": "av-db",
+      "sha": "a756dcb2527f85df9528e69b13af51e92ba87e54",
+      "date": "2026-12-26T23:47:33+00:00",
+      "subject": "Update AV database"
+    },
+    "model": {
+      "branch": "ml-model",
+      "sha": "bfeb8e871809303d5166dac2e432e0cae90d1fdc",
+      "date": "2026-12-13T19:22:17+00:00",
+      "subject": "Publish model"
+    },
+    "status": "attention",
+    "halt": [],
+    "attention": [
+      "source ai-intel: empty"
+    ],
+    "file_count": 111
+  },
+  "tree": [
+    {
+      "path": ".github/dependabot.yml",
+      "mode": "100644",
+      "blob": "112cc047fe19766cc3ddff4121d916f388041530",
+      "size": 308
+    },
+    {
+      "path": ".github/workflows/build.yml",
+      "mode": "100644",
+      "blob": "b38e9f9cedfb0abf33a55f605eb6c0d412fdcf3c",
+      "size": 5682
+    },
+    {
+      "path": ".github/workflows/security.yml",
+      "mode": "100644",
+      "blob": "c46b7f1b0cd432f8ae1abbd098e887abe95c370e",
+      "size": 898
+    },
+    {
+      "path": ".github/workflows/train-ml.yml",
+      "mode": "100644",
+      "blob": "10a8d450fe303f9b800cd1ff96ebc6f83ee5a435",
+      "size": 5184
+    },
+    {
+      "path": ".github/workflows/update-av-db.yml",
+      "mode": "100644",
+      "blob": "798c53318d870dca616f4d6abf2abbee5080a50a",
+      "size": 3940
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "blob": "793a85165f27684ed230626fa2e8976f4eaeefa6",
+      "size": 183
+    },
+    {
+      "path": "PRIVACY.md",
+      "mode": "100644",
+      "blob": "9eaffacfc7dd32bc39b3e12ab864a2249acbb579",
+      "size": 1434
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "blob": "ae611a58d3d12581cb488cfe50bef0c58dbd1419",
+      "size": 25381
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "blob": "98cbffe9cd69ee29162353824e1d3ca74b5bd726",
+      "size": 2454
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "mode": "100644",
+      "blob": "d603cdbf1b400b105a1d057c7ff246a67b164fca",
+      "size": 2844
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "mode": "100644",
+      "blob": "8a17553b248dbb4366ce2b5038be814915c20d32",
+      "size": 572
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "mode": "100644",
+      "blob": "cdd5868a921559959b48129be98a1e93bc8b1a5c",
+      "size": 3656
+    },
+    {
+      "path": "app/src/main/assets/av-db.json",
+      "mode": "100644",
+      "blob": "a997c0c1e4020c21c09b80ed30032705195e8724",
+      "size": 2458
+    },
+    {
+      "path": "app/src/main/assets/av-pub-mldsa65.pem",
+      "mode": "100644",
+      "blob": "2e5b9b0abbc5ed6632ccb92d30a470af5eb19cec",
+      "size": 2726
+    },
+    {
+      "path": "app/src/main/assets/av-pub.pem",
+      "mode": "100644",
+      "blob": "21c173e6683cd92ff3792f328f2edf3ffd7c552c",
+      "size": 178
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Aead.kt",
+      "mode": "100644",
+      "blob": "0572065c96b7da97009968f0517a1e2cb14e1937",
+      "size": 5701
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppLock.kt",
+      "mode": "100644",
+      "blob": "4d5fca8a0b2ca528f00096158602a36e2ee721a7",
+      "size": 11961
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppUpdater.kt",
+      "mode": "100644",
+      "blob": "8aa4f78cfbc93ad99a048da8fadb9b89a16ac8ac",
+      "size": 15636
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "mode": "100644",
+      "blob": "2685041123d2dbaf6b7380fdeb41cb40de774759",
+      "size": 20556
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "mode": "100644",
+      "blob": "b187c308eabfb55a69454a77bf6520f62897bb22",
+      "size": 35937
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "mode": "100644",
+      "blob": "eb7c1ba16997464defdb8d443e47899a2b937e27",
+      "size": 16219
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvMl.kt",
+      "mode": "100644",
+      "blob": "d6f464add7e5be43603101a3e82359fbb20871a5",
+      "size": 9356
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "mode": "100644",
+      "blob": "b3f7f660f973d839e977ec83fa8b7d8b5b13893a",
+      "size": 19131
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvUi.kt",
+      "mode": "100644",
+      "blob": "0861a9a0475b89af4bfcf69a2b0b7ca884667f9a",
+      "size": 54087
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Blocker.kt",
+      "mode": "100644",
+      "blob": "3e053bc9ada2582ed2b501648868ecd43ea35e25",
+      "size": 3858
+    },
+    {
+      "path": "app/src/main/java/app/payesh/CleanerUi.kt",
+      "mode": "100644",
+      "blob": "925cfc8c53eb036f517708e5ee0023adb67ed5c8",
+      "size": 16777
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardLive.kt",
+      "mode": "100644",
+      "blob": "f44bd90450706409bccbc5f7c9f96980e8e36ec6",
+      "size": 13970
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardSync.kt",
+      "mode": "100644",
+      "blob": "bcc61c415ce661b349008d31fefd989a5855736b",
+      "size": 11931
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "mode": "100644",
+      "blob": "924e309b267cc5e2427d5f945db01af67ae7f7aa",
+      "size": 12014
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DeepScan.kt",
+      "mode": "100644",
+      "blob": "a676057ce39a0c1add28ee9008e7443aaeee75ed",
+      "size": 23112
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DnsProxy.kt",
+      "mode": "100644",
+      "blob": "926ca2ff2dffd021660035f14a554c786110e890",
+      "size": 15827
+    },
+    {
+      "path": "app/src/main/java/app/payesh/EventLog.kt",
+      "mode": "100644",
+      "blob": "467e1f4a0e83bbe034f510572554715c32abc163",
+      "size": 2204
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Firewall.kt",
+      "mode": "100644",
+      "blob": "0608b6d316d68bae88c1011875db9a9ec8cdb173",
+      "size": 4851
+    },
+    {
+      "path": "app/src/main/java/app/payesh/GuardService.kt",
+      "mode": "100644",
+      "blob": "71cfed7d4e5e4d17c0bca66196b06f47aa2c70b5",
+      "size": 32106
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "mode": "100644",
+      "blob": "69a43f1a07b9c445f7c3fb654fcf8514d594f530",
+      "size": 9435
+    },
+    {
+      "path": "app/src/main/java/app/payesh/HistoryUi.kt",
+      "mode": "100644",
+      "blob": "bead6620032ed006a64619f99378cc58fa719c5d",
+      "size": 12985
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainActivity.kt",
+      "mode": "100644",
+      "blob": "64689ea4ac042a40f2d2b067e3724464c38282d2",
+      "size": 4163
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "mode": "100644",
+      "blob": "f00a2b87a5042af819e1e1d72d11ec42f4a1e656",
+      "size": 6318
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlDsa.kt",
+      "mode": "100644",
+      "blob": "ca03f16d569500033ef6934e9be1148d03398322",
+      "size": 3953
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlFeatures.kt",
+      "mode": "100644",
+      "blob": "66b99072af0750705921de390679f598014aebc7",
+      "size": 6101
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlModel.kt",
+      "mode": "100644",
+      "blob": "57784f1089a262406aa58ba973f30d63d8e3680c",
+      "size": 4383
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NativeEngine.kt",
+      "mode": "100644",
+      "blob": "438d64fd88a2ed26fadd409fbfda8b34f8e4fb20",
+      "size": 1668
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Nav.kt",
+      "mode": "100644",
+      "blob": "07d03fbaa88296f553a57bdd75791463f697c27f",
+      "size": 2644
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "mode": "100644",
+      "blob": "d089ffdcc6abd833a280165a8ddf2c5e4c6cf474",
+      "size": 41499
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "mode": "100644",
+      "blob": "baae410c4913719a7500916e69bf892b2fa6b54b",
+      "size": 30363
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pkt.kt",
+      "mode": "100644",
+      "blob": "9887f35e28da11cdb41a21e20f56bf97ad4a81eb",
+      "size": 4689
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Plog.kt",
+      "mode": "100644",
+      "blob": "f28b5a70929f1b6d7c01e9d0b764dfefa972cb27",
+      "size": 902
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pq.kt",
+      "mode": "100644",
+      "blob": "6f1f6ee928911cc80a7777f976ba0b34bd0c9552",
+      "size": 6185
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PqSeal.kt",
+      "mode": "100644",
+      "blob": "8b1011e65158275b54bb5632788d36ded1e0d1b2",
+      "size": 9812
+    },
+    {
+      "path": "app/src/main/java/app/payesh/ProtectionCards.kt",
+      "mode": "100644",
+      "blob": "7cf68607834449338d491db0ecc6f55238e732c7",
+      "size": 6567
+    },
+    {
+      "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
+      "mode": "100644",
+      "blob": "3df3989279d60389691a2a7e99160c2ef8f96a37",
+      "size": 26789
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Secrets.kt",
+      "mode": "100644",
+      "blob": "0a3eda77d8da48c29bb03b4be4401f4610834ddb",
+      "size": 3685
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Sniff.kt",
+      "mode": "100644",
+      "blob": "868f91ab270d7c798a1d630e2340ae9c3967d824",
+      "size": 3865
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Splash.kt",
+      "mode": "100644",
+      "blob": "da0329efb9af4c786267665fb51a0b3a36c2be7d",
+      "size": 3227
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "mode": "100644",
+      "blob": "c340fe8372718bd7c9bbc41170e4d72879df25e5",
+      "size": 14547
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitorUi.kt",
+      "mode": "100644",
+      "blob": "5b64c3ece22495ed3b9fbecf5f50d7fff106cff4",
+      "size": 27299
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysStats.kt",
+      "mode": "100644",
+      "blob": "ac0aff34d2dfe96f5f919ffb4b6ba52673152eb8",
+      "size": 4024
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysUi.kt",
+      "mode": "100644",
+      "blob": "5263cfc88729275144534abea8cc5095816a25d5",
+      "size": 16141
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Tracker.kt",
+      "mode": "100644",
+      "blob": "f3cebd69de2952ef887dad8316a029cc1b0fb3ee",
+      "size": 1729
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Ui.kt",
+      "mode": "100644",
+      "blob": "e489f83ecb7ab2ace967a73491da5f14e77035d2",
+      "size": 21587
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Vault.kt",
+      "mode": "100644",
+      "blob": "92d31e910004664dea2c777519f68a896a4dce14",
+      "size": 19970
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "mode": "100644",
+      "blob": "b7063fadb8d707c5e6b23d55214125076060ac81",
+      "size": 7388
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VtCard.kt",
+      "mode": "100644",
+      "blob": "9974410e2a45e8bad1392b4d7653e7d4ec14727d",
+      "size": 4102
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_fg.xml",
+      "mode": "100644",
+      "blob": "c919c413ab32619cbc514655eb5daf348f0e8d52",
+      "size": 5123
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_mono.xml",
+      "mode": "100644",
+      "blob": "4059074e2c6fdaf54085aec66010e51ef7fbacc0",
+      "size": 892
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_notif.xml",
+      "mode": "100644",
+      "blob": "90558c8a000a2bf97d9e4686539f6a2ef1e9389f",
+      "size": 838
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_alien.xml",
+      "mode": "100644",
+      "blob": "5b82c320036ed0d11d958ad5b0f9742ae8836e49",
+      "size": 1797
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_head.xml",
+      "mode": "100644",
+      "blob": "ed6d71e5cc32fcf6dcefca745af8b7016c205fdc",
+      "size": 2972
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_mouth.xml",
+      "mode": "100644",
+      "blob": "8123f55448974e379f4cff65b8ca4604621a2aed",
+      "size": 440
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_teeth.xml",
+      "mode": "100644",
+      "blob": "225b551256b201830542a4c01fd411028da03eae",
+      "size": 365
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "mode": "100644",
+      "blob": "376ac06a245ca262b91e309a3ede16010f28446d",
+      "size": 292
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
+      "mode": "100644",
+      "blob": "376ac06a245ca262b91e309a3ede16010f28446d",
+      "size": 292
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "mode": "100644",
+      "blob": "e87e2d6b3c9dfeed229c43a4132780384ba405db",
+      "size": 102
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "mode": "100644",
+      "blob": "62558a9775699840560dc193abc2f429f030dd84",
+      "size": 71
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "mode": "100644",
+      "blob": "2b94611e98531735d6251a80e63beab1c4054582",
+      "size": 433
+    },
+    {
+      "path": "app/src/main/rust/Cargo.lock",
+      "mode": "100644",
+      "blob": "2bb000d368d5a20d1694b7a6c891872df9bf7303",
+      "size": 9227
+    },
+    {
+      "path": "app/src/main/rust/Cargo.toml",
+      "mode": "100644",
+      "blob": "3d4b72682a06caac9d45a1e5a65a4d7302e08dc1",
+      "size": 270
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "mode": "100644",
+      "blob": "a462d8db55fab1602679f9bfc40afbabc0a413ed",
+      "size": 7068
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "mode": "100644",
+      "blob": "96c1a0af5d725a27cb528573cefb2364be0d38e8",
+      "size": 4394
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "mode": "100644",
+      "blob": "f2bb015ebecae0af1183f53858d671785ae78530",
+      "size": 8905
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "mode": "100644",
+      "blob": "1c4d80b4bfb41ad90ccfeb11a569bd82f90ea80a",
+      "size": 20425
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "mode": "100644",
+      "blob": "45c46dfad167ef15a1821b6fd3356ebadf44c33e",
+      "size": 4347
+    },
+    {
+      "path": "app/src/test/java/app/payesh/BlockerTest.kt",
+      "mode": "100644",
+      "blob": "3ba2529ed5e129c40e87aacd7f0fe723cc15de96",
+      "size": 2980
+    },
+    {
+      "path": "app/src/test/java/app/payesh/MlTest.kt",
+      "mode": "100644",
+      "blob": "a6df598425fa723185fdf66c33db6c5b5fde1898",
+      "size": 4232
+    },
+    {
+      "path": "app/src/test/java/app/payesh/PktTest.kt",
+      "mode": "100644",
+      "blob": "f50165f661657bcb5596f8b4a7d6854f8cdffae9",
+      "size": 2273
+    },
+    {
+      "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
+      "mode": "100644",
+      "blob": "df6aac2e7fd3bb732cc1b151b1bd3e1bddbd4de0",
+      "size": 9840
+    },
+    {
+      "path": "app/src/test/resources/golden-apk.zip",
+      "mode": "100644",
+      "blob": "eb0ad36766c62596b4aa2ba356bb387c602d16e3",
+      "size": 7680
+    },
+    {
+      "path": "app/src/test/resources/golden.pmlm",
+      "mode": "100644",
+      "blob": "b2d60e3d42a429ad79230aa617b5e0cdb7e75b50",
+      "size": 23870
+    },
+    {
+      "path": "app/src/test/resources/golden.txt",
+      "mode": "100644",
+      "blob": "7c122b0d48e7da1235f4282771a0cd0e3aa1f005",
+      "size": 2398
+    },
+    {
+      "path": "av-db/build_db.py",
+      "mode": "100644",
+      "blob": "9d8bd0298616a7f762e7889bf3bcff37e1ba6b7d",
+      "size": 14020
+    },
+    {
+      "path": "av-db/custom.json",
+      "mode": "100644",
+      "blob": "de13389913d7f369238ca3adb624b58c7596f424",
+      "size": 3684
+    },
+    {
+      "path": "av-db/pq/av-pub-mldsa65.pem",
+      "mode": "100644",
+      "blob": "2e5b9b0abbc5ed6632ccb92d30a470af5eb19cec",
+      "size": 2726
+    },
+    {
+      "path": "av-db/review_db.py",
+      "mode": "100644",
+      "blob": "4634c533006d49675ac5f16ce1a92b32da20d071",
+      "size": 2938
+    },
+    {
+      "path": "av-db/tools/enable_pq_enforcement.sh",
+      "mode": "100755",
+      "blob": "0b831c172cbd0e3dcbe62b9be17e87ae892fa05f",
+      "size": 581
+    },
+    {
+      "path": "av-db/tools/mldsa-sign.sh",
+      "mode": "100755",
+      "blob": "7443e0adfb76e212936cca404393ab9f0cbc50d7",
+      "size": 1197
+    },
+    {
+      "path": "av-db/tools/setup_pq_signing.sh",
+      "mode": "100755",
+      "blob": "6c4a20a3ef0ef4c3dfc7e457e34f664a979cc5f6",
+      "size": 1534
+    },
+    {
+      "path": "av-db/tools/setup_signing.sh",
+      "mode": "100755",
+      "blob": "7f6350189d8f2c95c5f8dd5d0e89f1800cbef7c0",
+      "size": 1603
+    },
+    {
+      "path": "build.gradle.kts",
+      "mode": "100644",
+      "blob": "017d90996969ec2fc080d15d578bd7ec1230ccf8",
+      "size": 142
+    },
+    {
+      "path": "gradle.properties",
+      "mode": "100644",
+      "blob": "459e0db2cf8af3c336fd21a46305046029f97a75",
+      "size": 100
+    },
+    {
+      "path": "ml/README.md",
+      "mode": "100644",
+      "blob": "c3cf0ab1578c839a0d4648bb12eb3898bd6d090d",
+      "size": 1832
+    },
+    {
+      "path": "ml/collect.py",
+      "mode": "100644",
+      "blob": "3647b661246c78e3bae8eec7e8727c5108b29620",
+      "size": 10530
+    },
+    {
+      "path": "ml/contrib/README.md",
+      "mode": "100644",
+      "blob": "bbd6fbaa80e896a02e15b2280afe94cb5652853b",
+      "size": 795
+    },
+    {
+      "path": "ml/features.py",
+      "mode": "100644",
+      "blob": "21597dbce76c697304840d7105473a1182ab68e2",
+      "size": 4489
+    },
+    {
+      "path": "ml/pmlm.py",
+      "mode": "100644",
+      "blob": "b30d978c76c291879c4e830cadcd8a69d54af245",
+      "size": 3066
+    },
+    {
+      "path": "ml/test_ml.py",
+      "mode": "100644",
+      "blob": "92646a21d89c212870f17bf1c6c96b667b1fea57",
+      "size": 12436
+    },
+    {
+      "path": "ml/train.py",
+      "mode": "100644",
+      "blob": "e9aa32d6fb1f9198ef77c777dafe85a7a1dd3ce3",
+      "size": 9572
+    },
+    {
+      "path": "ml/vocab.py",
+      "mode": "100644",
+      "blob": "92ad75302a16a2df33cf77c3b33afd6776637d7e",
+      "size": 9628
+    },
+    {
+      "path": "settings.gradle.kts",
+      "mode": "100644",
+      "blob": "337a6ae582b387ba9b33fe7e6147ebe00d731a81",
+      "size": 279
+    },
+    {
+      "path": "tools/make-keystore.sh",
+      "mode": "100755",
+      "blob": "aa8f8c7497ccff918a2962ff7789b1e5ec6af5f0",
+      "size": 1180
+    },
+    {
+      "path": "tools/make-sbom.py",
+      "mode": "100644",
+      "blob": "43def148bc85f1b9afda4a9d1e5db9c7e28ff0af",
+      "size": 1664
+    },
+    {
+      "path": "tools/termux-push.sh",
+      "mode": "100755",
+      "blob": "4180a6ba630707240efa6d82411048ea1802eb09",
+      "size": 2569
+    }
+  ],
+  "database": {
+    "problems": [],
+    "warnings": [
+      "source ai-intel: empty"
+    ],
+    "signatures": {
+      "ecdsa": {
+        "status": "valid",
+        "bytes": 71
+      },
+      "mldsa65": {
+        "status": "valid",
+        "bytes": 3309
+      }
+    },
+    "counts": {
+      "hashes": 4252,
+      "packages": 615,
+      "certs": 473,
+      "domains": 8388,
+      "entry_names": 7,
+      "patterns": 0,
+      "rules": 9
+    },
+    "sources": [
+      {
+        "name": "MalwareBazaar",
+        "status": "ok",
+        "count": 70,
+        "new": 2
+      },
+      {
+        "name": "stalkerware-indicators",
+        "status": "ok",
+        "count": 5245
+      },
+      {
+        "name": "ThreatFox",
+        "status": "ok",
+        "count": 1683,
+        "history": 7545
+      },
+      {
+        "name": "ai-intel",
+        "status": "empty",
+        "count": 0
+      },
+      {
+        "name": "custom.json",
+        "status": "ok",
+        "count": 0
+      }
+    ],
+    "schema": 2,
+    "version": 157,
+    "generated": "2026-12-26T23:47:33Z",
+    "min_app": 1,
+    "size": 829948,
+    "sha256": "a429324dc0a68624476f67ccfa0e8dbdd6dd197ea13f4c5dd2140735e43ac587",
+    "checksum": {
+      "manifest": true,
+      "size": true,
+      "checksums_txt": true
+    },
+    "manifest_counts": {
+      "hashes": 4252,
+      "packages": 615,
+      "certs": 473,
+      "domains": 8388,
+      "entry_names": 7,
+      "patterns": 0,
+      "rules": 9
+    },
+    "app_parser_dropped": {
+      "hashes": 0,
+      "packages": 0,
+      "certs": 0,
+      "domains": 0,
+      "entry_names": 0,
+      "patterns": 0
+    },
+    "commit": "a756dcb2527f85df9528e69b13af51e92ba87e54",
+    "previous": {
+      "commit": "1032dc85fa945b6391fb2a288c9804f27ec822f3",
+      "version": 156,
+      "diff": {
+        "hashes": {
+          "before": 4250,
+          "after": 4252,
+          "added": 2,
+          "removed": 0,
+          "sample_added": [
+            "a3fb768e9aa1dd37a6f5ffb1dfd5af392a0356a6c067a5e671ba7271a4d915eb",
+            "500d8d38fa415a235c8bf80ca5ae001ceade569b9e046a7d8758ea06058f71c4"
+          ],
+          "sample_removed": [],
+          "alert": false
+        },
+        "packages": {
+          "before": 615,
+          "after": 615,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "certs": {
+          "before": 473,
+          "after": 473,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "domains": {
+          "before": 8386,
+          "after": 8388,
+          "added": 2,
+          "removed": 0,
+          "sample_added": [
+            "l4.boyabet.net",
+            "api.cloverleaff.win"
+          ],
+          "sample_removed": [],
+          "alert": false
+        },
+        "entry_names": {
+          "before": 7,
+          "after": 7,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "patterns": {
+          "before": 0,
+          "after": 0,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "rules": {
+          "before": 9,
+          "after": 9,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        }
+      }
+    },
+    "bundled_asset": {
+      "version": 1,
+      "updated": "2026-10-21T03:17:19Z",
+      "counts": {
+        "hashes": 0,
+        "packages": 0,
+        "certs": 0,
+        "domains": 0,
+        "entry_names": 7,
+        "patterns": 0,
+        "rules": 9
+      },
+      "same_as_live": false,
+      "note": "Asset on the main branch. A built APK may contain a different database (the CI bundling step is best-effort); inspect the APK to know."
+    }
+  },
+  "model": {
+    "commit": "bfeb8e871809303d5166dac2e432e0cae90d1fdc",
+    "size": 1455405,
+    "sha256": "1dc99e59640d52f3e499e0d87c342b2494a1fd595ca878890f216972211ba03f",
+    "signatures": {
+      "ecdsa": {
+        "status": "valid",
+        "bytes": 70
+      },
+      "mldsa65": {
+        "status": "valid",
+        "bytes": 3309
+      }
+    },
+    "report": {
+      "vocab_hash": "0ec31f67b756d5ae",
+      "n_benign": 1100,
+      "n_malware": 488,
+      "n_families": 64,
+      "published": true,
+      "reason": "ok",
+      "val_auc": 0.9912804586717631,
+      "test_auc": 0.9990984899707009,
+      "threshold": 0.8128054738044739,
+      "test_tpr": 0.9310344827586207,
+      "test_fpr": 0.006535947712418301,
+      "n_train": 1178,
+      "n_val": 228,
+      "n_test": 182,
+      "trained_utc": "2026-12-13T19:22:15Z"
+    },
+    "problems": [],
+    "warnings": []
+  }
+}

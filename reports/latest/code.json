@@ -1,0 +1,2671 @@
+{
+  "files": [
+    {
+      "path": ".github/dependabot.yml",
+      "size": 308,
+      "lines": 11,
+      "area": "ci"
+    },
+    {
+      "path": ".github/workflows/build.yml",
+      "size": 5682,
+      "lines": 117,
+      "area": "ci"
+    },
+    {
+      "path": ".github/workflows/security.yml",
+      "size": 898,
+      "lines": 32,
+      "area": "ci"
+    },
+    {
+      "path": ".github/workflows/train-ml.yml",
+      "size": 5184,
+      "lines": 118,
+      "area": "ci"
+    },
+    {
+      "path": ".github/workflows/update-av-db.yml",
+      "size": 3940,
+      "lines": 93,
+      "area": "ci"
+    },
+    {
+      "path": ".gitignore",
+      "size": 183,
+      "lines": 16,
+      "area": "other"
+    },
+    {
+      "path": "PRIVACY.md",
+      "size": 1434,
+      "lines": 17,
+      "area": "docs"
+    },
+    {
+      "path": "README.md",
+      "size": 25381,
+      "lines": 161,
+      "area": "docs"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 2454,
+      "lines": 30,
+      "area": "docs"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "size": 2844,
+      "lines": 67,
+      "area": "build"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "size": 572,
+      "lines": 15,
+      "area": "build"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "size": 3656,
+      "lines": 82,
+      "area": "build"
+    },
+    {
+      "path": "app/src/main/assets/av-db.json",
+      "size": 2458,
+      "lines": 1,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/assets/av-pub-mldsa65.pem",
+      "size": 2726,
+      "lines": 44,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/assets/av-pub.pem",
+      "size": 178,
+      "lines": 4,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Aead.kt",
+      "size": 5701,
+      "lines": 143,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppLock.kt",
+      "size": 11961,
+      "lines": 231,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppUpdater.kt",
+      "size": 15636,
+      "lines": 287,
+      "area": "db-update-signature"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "size": 20556,
+      "lines": 380,
+      "area": "db-update-signature"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "size": 35937,
+      "lines": 652,
+      "area": "antivirus-engine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "size": 16219,
+      "lines": 330,
+      "area": "realtime-guard"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvMl.kt",
+      "size": 9356,
+      "lines": 182,
+      "area": "ml"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "size": 19131,
+      "lines": 383,
+      "area": "antivirus-engine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvUi.kt",
+      "size": 54087,
+      "lines": 979,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Blocker.kt",
+      "size": 3858,
+      "lines": 81,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/CleanerUi.kt",
+      "size": 16777,
+      "lines": 340,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardLive.kt",
+      "size": 13970,
+      "lines": 272,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardSync.kt",
+      "size": 11931,
+      "lines": 220,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "size": 12014,
+      "lines": 274,
+      "area": "antivirus-engine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DeepScan.kt",
+      "size": 23112,
+      "lines": 355,
+      "area": "antivirus-engine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DnsProxy.kt",
+      "size": 15827,
+      "lines": 355,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/EventLog.kt",
+      "size": 2204,
+      "lines": 54,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Firewall.kt",
+      "size": 4851,
+      "lines": 106,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/GuardService.kt",
+      "size": 32106,
+      "lines": 629,
+      "area": "realtime-guard"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "size": 9435,
+      "lines": 227,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/HistoryUi.kt",
+      "size": 12985,
+      "lines": 274,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainActivity.kt",
+      "size": 4163,
+      "lines": 101,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "size": 6318,
+      "lines": 158,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlDsa.kt",
+      "size": 3953,
+      "lines": 71,
+      "area": "ml"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlFeatures.kt",
+      "size": 6101,
+      "lines": 133,
+      "area": "ml"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlModel.kt",
+      "size": 4383,
+      "lines": 93,
+      "area": "ml"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NativeEngine.kt",
+      "size": 1668,
+      "lines": 40,
+      "area": "antivirus-engine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Nav.kt",
+      "size": 2644,
+      "lines": 53,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "size": 41499,
+      "lines": 675,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "size": 30363,
+      "lines": 721,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pkt.kt",
+      "size": 4689,
+      "lines": 121,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Plog.kt",
+      "size": 902,
+      "lines": 33,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pq.kt",
+      "size": 6185,
+      "lines": 138,
+      "area": "db-update-signature"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PqSeal.kt",
+      "size": 9812,
+      "lines": 175,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/ProtectionCards.kt",
+      "size": 6567,
+      "lines": 102,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
+      "size": 26789,
+      "lines": 344,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Secrets.kt",
+      "size": 3685,
+      "lines": 80,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Sniff.kt",
+      "size": 3865,
+      "lines": 109,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Splash.kt",
+      "size": 3227,
+      "lines": 74,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "size": 14547,
+      "lines": 270,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitorUi.kt",
+      "size": 27299,
+      "lines": 496,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysStats.kt",
+      "size": 4024,
+      "lines": 91,
+      "area": "android-other"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysUi.kt",
+      "size": 16141,
+      "lines": 317,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Tracker.kt",
+      "size": 1729,
+      "lines": 50,
+      "area": "network-vpn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Ui.kt",
+      "size": 21587,
+      "lines": 469,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Vault.kt",
+      "size": 19970,
+      "lines": 359,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "size": 7388,
+      "lines": 167,
+      "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VtCard.kt",
+      "size": 4102,
+      "lines": 78,
+      "area": "android-ui"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_fg.xml",
+      "size": 5123,
+      "lines": 42,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_mono.xml",
+      "size": 892,
+      "lines": 9,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_notif.xml",
+      "size": 838,
+      "lines": 8,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_alien.xml",
+      "size": 1797,
+      "lines": 15,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_head.xml",
+      "size": 2972,
+      "lines": 25,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_mouth.xml",
+      "size": 440,
+      "lines": 6,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/drawable/logo_teeth.xml",
+      "size": 365,
+      "lines": 6,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "size": 292,
+      "lines": 6,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
+      "size": 292,
+      "lines": 6,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "size": 102,
+      "lines": 4,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "size": 71,
+      "lines": 3,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "size": 433,
+      "lines": 9,
+      "area": "other"
+    },
+    {
+      "path": "app/src/main/rust/Cargo.lock",
+      "size": 9227,
+      "lines": 0,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/Cargo.toml",
+      "size": 270,
+      "lines": 20,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "size": 7068,
+      "lines": 233,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "size": 4394,
+      "lines": 112,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "size": 8905,
+      "lines": 269,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "size": 20425,
+      "lines": 547,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "size": 4347,
+      "lines": 126,
+      "area": "rust-engine"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/BlockerTest.kt",
+      "size": 2980,
+      "lines": 64,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/MlTest.kt",
+      "size": 4232,
+      "lines": 85,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/PktTest.kt",
+      "size": 2273,
+      "lines": 51,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
+      "size": 9840,
+      "lines": 176,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/resources/golden-apk.zip",
+      "size": 7680,
+      "lines": 0,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/resources/golden.pmlm",
+      "size": 23870,
+      "lines": 0,
+      "area": "tests"
+    },
+    {
+      "path": "app/src/test/resources/golden.txt",
+      "size": 2398,
+      "lines": 8,
+      "area": "tests"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "size": 14020,
+      "lines": 306,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/custom.json",
+      "size": 3684,
+      "lines": 168,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/pq/av-pub-mldsa65.pem",
+      "size": 2726,
+      "lines": 44,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/review_db.py",
+      "size": 2938,
+      "lines": 68,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/tools/enable_pq_enforcement.sh",
+      "size": 581,
+      "lines": 8,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/tools/mldsa-sign.sh",
+      "size": 1197,
+      "lines": 25,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/tools/setup_pq_signing.sh",
+      "size": 1534,
+      "lines": 24,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "av-db/tools/setup_signing.sh",
+      "size": 1603,
+      "lines": 26,
+      "area": "database-pipeline"
+    },
+    {
+      "path": "build.gradle.kts",
+      "size": 142,
+      "lines": 4,
+      "area": "build"
+    },
+    {
+      "path": "gradle.properties",
+      "size": 100,
+      "lines": 3,
+      "area": "build"
+    },
+    {
+      "path": "ml/README.md",
+      "size": 1832,
+      "lines": 19,
+      "area": "docs"
+    },
+    {
+      "path": "ml/collect.py",
+      "size": 10530,
+      "lines": 264,
+      "area": "ml"
+    },
+    {
+      "path": "ml/contrib/README.md",
+      "size": 795,
+      "lines": 10,
+      "area": "docs"
+    },
+    {
+      "path": "ml/features.py",
+      "size": 4489,
+      "lines": 133,
+      "area": "ml"
+    },
+    {
+      "path": "ml/pmlm.py",
+      "size": 3066,
+      "lines": 98,
+      "area": "ml"
+    },
+    {
+      "path": "ml/test_ml.py",
+      "size": 12436,
+      "lines": 240,
+      "area": "tests"
+    },
+    {
+      "path": "ml/train.py",
+      "size": 9572,
+      "lines": 246,
+      "area": "ml"
+    },
+    {
+      "path": "ml/vocab.py",
+      "size": 9628,
+      "lines": 155,
+      "area": "ml"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "size": 279,
+      "lines": 9,
+      "area": "build"
+    },
+    {
+      "path": "tools/make-keystore.sh",
+      "size": 1180,
+      "lines": 21,
+      "area": "tools"
+    },
+    {
+      "path": "tools/make-sbom.py",
+      "size": 1664,
+      "lines": 35,
+      "area": "tools"
+    },
+    {
+      "path": "tools/termux-push.sh",
+      "size": 2569,
+      "lines": 59,
+      "area": "tools"
+    }
+  ],
+  "lineCounts": {
+    ".github/dependabot.yml": 11,
+    ".github/workflows/build.yml": 117,
+    ".github/workflows/security.yml": 32,
+    ".github/workflows/train-ml.yml": 118,
+    ".github/workflows/update-av-db.yml": 93,
+    ".gitignore": 16,
+    "PRIVACY.md": 17,
+    "README.md": 161,
+    "SECURITY.md": 30,
+    "app/build.gradle.kts": 67,
+    "app/proguard-rules.pro": 15,
+    "app/src/main/AndroidManifest.xml": 82,
+    "app/src/main/assets/av-db.json": 1,
+    "app/src/main/assets/av-pub-mldsa65.pem": 44,
+    "app/src/main/assets/av-pub.pem": 4,
+    "app/src/main/java/app/payesh/Aead.kt": 143,
+    "app/src/main/java/app/payesh/AppLock.kt": 231,
+    "app/src/main/java/app/payesh/AppUpdater.kt": 287,
+    "app/src/main/java/app/payesh/AvDb.kt": 380,
+    "app/src/main/java/app/payesh/AvEngine.kt": 652,
+    "app/src/main/java/app/payesh/AvGuard.kt": 330,
+    "app/src/main/java/app/payesh/AvMl.kt": 182,
+    "app/src/main/java/app/payesh/AvState.kt": 383,
+    "app/src/main/java/app/payesh/AvUi.kt": 979,
+    "app/src/main/java/app/payesh/Blocker.kt": 81,
+    "app/src/main/java/app/payesh/CleanerUi.kt": 340,
+    "app/src/main/java/app/payesh/DashboardLive.kt": 272,
+    "app/src/main/java/app/payesh/DashboardSync.kt": 220,
+    "app/src/main/java/app/payesh/Dedup.kt": 274,
+    "app/src/main/java/app/payesh/DeepScan.kt": 355,
+    "app/src/main/java/app/payesh/DnsProxy.kt": 355,
+    "app/src/main/java/app/payesh/EventLog.kt": 54,
+    "app/src/main/java/app/payesh/Firewall.kt": 106,
+    "app/src/main/java/app/payesh/GuardService.kt": 629,
+    "app/src/main/java/app/payesh/History.kt": 227,
+    "app/src/main/java/app/payesh/HistoryUi.kt": 274,
+    "app/src/main/java/app/payesh/MainActivity.kt": 101,
+    "app/src/main/java/app/payesh/MainVM.kt": 158,
+    "app/src/main/java/app/payesh/MlDsa.kt": 71,
+    "app/src/main/java/app/payesh/MlFeatures.kt": 133,
+    "app/src/main/java/app/payesh/MlModel.kt": 93,
+    "app/src/main/java/app/payesh/NativeEngine.kt": 40,
+    "app/src/main/java/app/payesh/Nav.kt": 53,
+    "app/src/main/java/app/payesh/NetScan.kt": 675,
+    "app/src/main/java/app/payesh/PayeshVpnService.kt": 721,
+    "app/src/main/java/app/payesh/Pkt.kt": 121,
+    "app/src/main/java/app/payesh/Plog.kt": 33,
+    "app/src/main/java/app/payesh/Pq.kt": 138,
+    "app/src/main/java/app/payesh/PqSeal.kt": 175,
+    "app/src/main/java/app/payesh/ProtectionCards.kt": 102,
+    "app/src/main/java/app/payesh/QuarantineUi.kt": 344,
+    "app/src/main/java/app/payesh/Secrets.kt": 80,
+    "app/src/main/java/app/payesh/Sniff.kt": 109,
+    "app/src/main/java/app/payesh/Splash.kt": 74,
+    "app/src/main/java/app/payesh/SysMonitor.kt": 270,
+    "app/src/main/java/app/payesh/SysMonitorUi.kt": 496,
+    "app/src/main/java/app/payesh/SysStats.kt": 91,
+    "app/src/main/java/app/payesh/SysUi.kt": 317,
+    "app/src/main/java/app/payesh/Tracker.kt": 50,
+    "app/src/main/java/app/payesh/Ui.kt": 469,
+    "app/src/main/java/app/payesh/Vault.kt": 359,
+    "app/src/main/java/app/payesh/VaultFormat.kt": 167,
+    "app/src/main/java/app/payesh/VtCard.kt": 78,
+    "app/src/main/res/drawable/ic_fg.xml": 42,
+    "app/src/main/res/drawable/ic_mono.xml": 9,
+    "app/src/main/res/drawable/ic_notif.xml": 8,
+    "app/src/main/res/drawable/logo_alien.xml": 15,
+    "app/src/main/res/drawable/logo_head.xml": 25,
+    "app/src/main/res/drawable/logo_mouth.xml": 6,
+    "app/src/main/res/drawable/logo_teeth.xml": 6,
+    "app/src/main/res/mipmap-anydpi/ic_launcher.xml": 6,
+    "app/src/main/res/mipmap-anydpi/ic_launcher_round.xml": 6,
+    "app/src/main/res/values/colors.xml": 4,
+    "app/src/main/res/values/strings.xml": 3,
+    "app/src/main/res/values/themes.xml": 9,
+    "app/src/main/rust/Cargo.lock": 0,
+    "app/src/main/rust/Cargo.toml": 20,
+    "app/src/main/rust/src/engine.rs": 233,
+    "app/src/main/rust/src/integrity.rs": 112,
+    "app/src/main/rust/src/lib.rs": 269,
+    "app/src/main/rust/src/sysinfo.rs": 547,
+    "app/src/main/rust/src/watch.rs": 126,
+    "app/src/test/java/app/payesh/BlockerTest.kt": 64,
+    "app/src/test/java/app/payesh/MlTest.kt": 85,
+    "app/src/test/java/app/payesh/PktTest.kt": 51,
+    "app/src/test/java/app/payesh/QuarantineTest.kt": 176,
+    "app/src/test/resources/golden-apk.zip": 0,
+    "app/src/test/resources/golden.pmlm": 0,
+    "app/src/test/resources/golden.txt": 8,
+    "av-db/build_db.py": 306,
+    "av-db/custom.json": 168,
+    "av-db/pq/av-pub-mldsa65.pem": 44,
+    "av-db/review_db.py": 68,
+    "av-db/tools/enable_pq_enforcement.sh": 8,
+    "av-db/tools/mldsa-sign.sh": 25,
+    "av-db/tools/setup_pq_signing.sh": 24,
+    "av-db/tools/setup_signing.sh": 26,
+    "build.gradle.kts": 4,
+    "gradle.properties": 3,
+    "ml/README.md": 19,
+    "ml/collect.py": 264,
+    "ml/contrib/README.md": 10,
+    "ml/features.py": 133,
+    "ml/pmlm.py": 98,
+    "ml/test_ml.py": 240,
+    "ml/train.py": 246,
+    "ml/vocab.py": 155,
+    "settings.gradle.kts": 9,
+    "tools/make-keystore.sh": 21,
+    "tools/make-sbom.py": 35,
+    "tools/termux-push.sh": 59
+  },
+  "symbols": [
+    {
+      "path": "app/src/main/java/app/payesh/Aead.kt",
+      "line": 11,
+      "kind": "class",
+      "name": "AeadException"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Aead.kt",
+      "line": 23,
+      "kind": "object",
+      "name": "Aead"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Aead.kt",
+      "line": 94,
+      "kind": "class",
+      "name": "AeadOutputStream"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppLock.kt",
+      "line": 51,
+      "kind": "object",
+      "name": "AppLock"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppUpdater.kt",
+      "line": 35,
+      "kind": "object",
+      "name": "AppUpdater"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AppUpdater.kt",
+      "line": 257,
+      "kind": "class",
+      "name": "UpdateReceiver"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "line": 23,
+      "kind": "class",
+      "name": "AvRule"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "line": 28,
+      "kind": "class",
+      "name": "AvDb"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "line": 49,
+      "kind": "class",
+      "name": "DbInfo"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "line": 55,
+      "kind": "class",
+      "name": "Resp"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvDb.kt",
+      "line": 57,
+      "kind": "object",
+      "name": "AvDbStore"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 27,
+      "kind": "class",
+      "name": "Finding"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 34,
+      "kind": "class",
+      "name": "Posture"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 37,
+      "kind": "class",
+      "name": "AvEnv"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 71,
+      "kind": "class",
+      "name": "ContentRes"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 73,
+      "kind": "class",
+      "name": "VtRes"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 74,
+      "kind": "class",
+      "name": "VtError"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 77,
+      "kind": "object",
+      "name": "Vt"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 118,
+      "kind": "object",
+      "name": "AvCloud"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvEngine.kt",
+      "line": 174,
+      "kind": "object",
+      "name": "Av"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "line": 18,
+      "kind": "object",
+      "name": "AvGuardState"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "line": 34,
+      "kind": "class",
+      "name": "DownloadWatcher"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "line": 207,
+      "kind": "object",
+      "name": "AvGuard"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvGuard.kt",
+      "line": 292,
+      "kind": "class",
+      "name": "GuardActionReceiver"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvMl.kt",
+      "line": 20,
+      "kind": "object",
+      "name": "AvMl"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 21,
+      "kind": "class",
+      "name": "AvStatus"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 28,
+      "kind": "class",
+      "name": "AvCounts"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 30,
+      "kind": "class",
+      "name": "NetThreat"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 32,
+      "kind": "class",
+      "name": "QItem"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 34,
+      "kind": "object",
+      "name": "AvPrefs"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 123,
+      "kind": "object",
+      "name": "AvNotify"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/AvState.kt",
+      "line": 153,
+      "kind": "object",
+      "name": "AvState"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Blocker.kt",
+      "line": 12,
+      "kind": "object",
+      "name": "Blocker"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardLive.kt",
+      "line": 26,
+      "kind": "object",
+      "name": "LiveBridge"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardLive.kt",
+      "line": 37,
+      "kind": "object",
+      "name": "DashboardLive"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardSync.kt",
+      "line": 50,
+      "kind": "object",
+      "name": "DashboardPrefs"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DashboardSync.kt",
+      "line": 72,
+      "kind": "object",
+      "name": "DashboardSync"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 25,
+      "kind": "class",
+      "name": "DFile"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 28,
+      "kind": "class",
+      "name": "DGroup"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 34,
+      "kind": "class",
+      "name": "DelResult"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 36,
+      "kind": "object",
+      "name": "Dedup"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 219,
+      "kind": "class",
+      "name": "CStatus"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Dedup.kt",
+      "line": 222,
+      "kind": "object",
+      "name": "CleanerState"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DeepScan.kt",
+      "line": 12,
+      "kind": "class",
+      "name": "DeepRes"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DeepScan.kt",
+      "line": 25,
+      "kind": "object",
+      "name": "Deep"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/DnsProxy.kt",
+      "line": 26,
+      "kind": "object",
+      "name": "DnsProxy"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/EventLog.kt",
+      "line": 16,
+      "kind": "object",
+      "name": "EventLog"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Firewall.kt",
+      "line": 21,
+      "kind": "object",
+      "name": "Firewall"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/GuardService.kt",
+      "line": 36,
+      "kind": "class",
+      "name": "GuardService"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/GuardService.kt",
+      "line": 616,
+      "kind": "class",
+      "name": "BootReceiver"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 17,
+      "kind": "object",
+      "name": "St"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 19,
+      "kind": "class",
+      "name": "HDest"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 21,
+      "kind": "class",
+      "name": "HApp"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 31,
+      "kind": "class",
+      "name": "HDay"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 33,
+      "kind": "class",
+      "name": "HistoryDb"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/History.kt",
+      "line": 53,
+      "kind": "object",
+      "name": "History"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainActivity.kt",
+      "line": 28,
+      "kind": "class",
+      "name": "MainActivity"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "line": 21,
+      "kind": "class",
+      "name": "ConnUi"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "line": 27,
+      "kind": "class",
+      "name": "AppUi"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "line": 35,
+      "kind": "class",
+      "name": "Meta"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "line": 37,
+      "kind": "object",
+      "name": "UsageAccess"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MainVM.kt",
+      "line": 67,
+      "kind": "class",
+      "name": "MainVM"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlDsa.kt",
+      "line": 12,
+      "kind": "object",
+      "name": "MlDsa"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlFeatures.kt",
+      "line": 15,
+      "kind": "class",
+      "name": "MlVector"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlFeatures.kt",
+      "line": 17,
+      "kind": "object",
+      "name": "MlFeatures"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/MlModel.kt",
+      "line": 13,
+      "kind": "class",
+      "name": "MlModel"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NativeEngine.kt",
+      "line": 8,
+      "kind": "object",
+      "name": "NativeEngine"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "line": 8,
+      "kind": "class",
+      "name": "Probe"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "line": 26,
+      "kind": "class",
+      "name": "ScanFinding"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "line": 34,
+      "kind": "class",
+      "name": "ScanReport"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/NetScan.kt",
+      "line": 48,
+      "kind": "object",
+      "name": "NetScan"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "line": 37,
+      "kind": "class",
+      "name": "SerialExec"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "line": 64,
+      "kind": "class",
+      "name": "PayeshVpnService"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pkt.kt",
+      "line": 4,
+      "kind": "object",
+      "name": "Pkt"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Plog.kt",
+      "line": 10,
+      "kind": "object",
+      "name": "Plog"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Pq.kt",
+      "line": 27,
+      "kind": "object",
+      "name": "Pq"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/PqSeal.kt",
+      "line": 25,
+      "kind": "object",
+      "name": "PqSeal"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
+      "line": 59,
+      "kind": "class",
+      "name": "PickAnyFile"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
+      "line": 66,
+      "kind": "class",
+      "name": "PickTree"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
+      "line": 72,
+      "kind": "class",
+      "name": "AppRow"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Secrets.kt",
+      "line": 21,
+      "kind": "object",
+      "name": "Secrets"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Sniff.kt",
+      "line": 4,
+      "kind": "object",
+      "name": "Sniff"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 26,
+      "kind": "class",
+      "name": "CoreInfo"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 28,
+      "kind": "class",
+      "name": "SysSnap"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 45,
+      "kind": "class",
+      "name": "ProcRow"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 46,
+      "kind": "class",
+      "name": "ThreadRow"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 47,
+      "kind": "class",
+      "name": "ProcSnap"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 49,
+      "kind": "class",
+      "name": "VolumeInfo"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 50,
+      "kind": "class",
+      "name": "AppStorage"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 53,
+      "kind": "class",
+      "name": "RecentApp"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 55,
+      "kind": "class",
+      "name": "BatteryInfo"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 60,
+      "kind": "class",
+      "name": "HardwareInfo"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysMonitor.kt",
+      "line": 62,
+      "kind": "object",
+      "name": "SysMonitor"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysStats.kt",
+      "line": 10,
+      "kind": "class",
+      "name": "SApp"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SysStats.kt",
+      "line": 16,
+      "kind": "object",
+      "name": "SysStats"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Tracker.kt",
+      "line": 8,
+      "kind": "class",
+      "name": "Conn"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Tracker.kt",
+      "line": 24,
+      "kind": "class",
+      "name": "UidStats"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Tracker.kt",
+      "line": 29,
+      "kind": "object",
+      "name": "Tracker"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Ui.kt",
+      "line": 70,
+      "kind": "class",
+      "name": "Filter"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Vault.kt",
+      "line": 31,
+      "kind": "class",
+      "name": "AndroidKeyWrapper"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Vault.kt",
+      "line": 64,
+      "kind": "class",
+      "name": "VaultItem"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/Vault.kt",
+      "line": 76,
+      "kind": "object",
+      "name": "Vault"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "line": 16,
+      "kind": "interface",
+      "name": "KeyWrapper"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "line": 22,
+      "kind": "class",
+      "name": "SoftKeyWrapper"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "line": 47,
+      "kind": "object",
+      "name": "VaultFormat"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "line": 84,
+      "kind": "class",
+      "name": "ContainerEntry"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/VaultFormat.kt",
+      "line": 91,
+      "kind": "object",
+      "name": "Container"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 8,
+      "kind": "fn",
+      "name": "hex"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 18,
+      "kind": "fn",
+      "name": "sha256_file"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 34,
+      "kind": "struct",
+      "name": "Scanner"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 47,
+      "kind": "fn",
+      "name": "new"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 78,
+      "kind": "fn",
+      "name": "feed"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 100,
+      "kind": "fn",
+      "name": "matches"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 104,
+      "kind": "fn",
+      "name": "bytes"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 108,
+      "kind": "fn",
+      "name": "entropy"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 129,
+      "kind": "fn",
+      "name": "sha256_abc"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 140,
+      "kind": "fn",
+      "name": "scanner_finds_across_chunks_case_insensitive"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 149,
+      "kind": "fn",
+      "name": "entropy_bounds"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 164,
+      "kind": "fn",
+      "name": "next"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 172,
+      "kind": "fn",
+      "name": "empty_and_oversized_patterns_are_ignored"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 181,
+      "kind": "fn",
+      "name": "entropy_of_uniform_and_constant_data"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 194,
+      "kind": "fn",
+      "name": "pattern_split_at_every_offset"
+    },
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "line": 207,
+      "kind": "fn",
+      "name": "scanner_random_robustness"
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "line": 10,
+      "kind": "fn",
+      "name": "prop"
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "line": 12,
+      "kind": "fn",
+      "name": "__system_property_get"
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "line": 27,
+      "kind": "fn",
+      "name": "prop"
+    },
+    {
+      "path": "app/src/main/rust/src/integrity.rs",
+      "line": 42,
+      "kind": "fn",
+      "name": "probe"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 18,
+      "kind": "fn",
+      "name": "guard"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 22,
+      "kind": "fn",
+      "name": "strings_to_java"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 39,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_sha256File"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 58,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerCreate"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 88,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerFeed"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 111,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerMatches"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 132,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerEntropy"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 139,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerBytes"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 146,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_scannerFree"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 159,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_watchCreate"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 167,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_watchAdd"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 185,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_watchNext"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 201,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_watchWake"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 210,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_watchFree"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 221,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_integrityProbe"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 231,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_sysSnapshot"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 236,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_sysInfo"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 241,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_sysProcesses"
+    },
+    {
+      "path": "app/src/main/rust/src/lib.rs",
+      "line": 250,
+      "kind": "fn",
+      "name": "Java_app_payesh_NativeEngine_sysStorage"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 13,
+      "kind": "fn",
+      "name": "rd"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 17,
+      "kind": "fn",
+      "name": "clean"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 24,
+      "kind": "fn",
+      "name": "kv_kb"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 35,
+      "kind": "fn",
+      "name": "cpuinfo_value"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 50,
+      "kind": "struct",
+      "name": "CpuTimes"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 56,
+      "kind": "struct",
+      "name": "StatSample"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 61,
+      "kind": "fn",
+      "name": "parse_stat"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 90,
+      "kind": "fn",
+      "name": "busy_pct"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 101,
+      "kind": "fn",
+      "name": "parse_proc_stat"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 117,
+      "kind": "fn",
+      "name": "clusters"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 126,
+      "kind": "fn",
+      "name": "arm_core_name"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 146,
+      "kind": "fn",
+      "name": "clk_tck"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 151,
+      "kind": "fn",
+      "name": "read_stat"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 155,
+      "kind": "fn",
+      "name": "cpu_indices"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 171,
+      "kind": "fn",
+      "name": "num_file"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 176,
+      "kind": "fn",
+      "name": "snapshot"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 348,
+      "kind": "fn",
+      "name": "info"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 398,
+      "kind": "fn",
+      "name": "processes"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 450,
+      "kind": "fn",
+      "name": "storage"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 474,
+      "kind": "fn",
+      "name": "meminfo_values"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 482,
+      "kind": "fn",
+      "name": "stat_and_percent"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 494,
+      "kind": "fn",
+      "name": "stat_missing_is_none"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 500,
+      "kind": "fn",
+      "name": "proc_stat_with_odd_name"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 511,
+      "kind": "fn",
+      "name": "cluster_grouping"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 517,
+      "kind": "fn",
+      "name": "arm_names"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 524,
+      "kind": "fn",
+      "name": "cpuinfo_lookup"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 532,
+      "kind": "fn",
+      "name": "snapshot_has_core_keys_on_linux"
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "line": 540,
+      "kind": "fn",
+      "name": "storage_of_root"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 10,
+      "kind": "struct",
+      "name": "Watch"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 17,
+      "kind": "fn",
+      "name": "new"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 33,
+      "kind": "fn",
+      "name": "add"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 48,
+      "kind": "fn",
+      "name": "wake"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 56,
+      "kind": "fn",
+      "name": "next"
+    },
+    {
+      "path": "app/src/main/rust/src/watch.rs",
+      "line": 120,
+      "kind": "fn",
+      "name": "drop"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/BlockerTest.kt",
+      "line": 9,
+      "kind": "class",
+      "name": "BlockerTest"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/MlTest.kt",
+      "line": 11,
+      "kind": "class",
+      "name": "MlTest"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/PktTest.kt",
+      "line": 9,
+      "kind": "class",
+      "name": "PktTest"
+    },
+    {
+      "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
+      "line": 17,
+      "kind": "class",
+      "name": "QuarantineTest"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 36,
+      "kind": "def",
+      "name": "http_get"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 42,
+      "kind": "def",
+      "name": "load_json"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 50,
+      "kind": "def",
+      "name": "clean_name"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 56,
+      "kind": "def",
+      "name": "src_malwarebazaar"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 67,
+      "kind": "def",
+      "name": "parse_bazaar"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 104,
+      "kind": "def",
+      "name": "src_threatfox"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 140,
+      "kind": "def",
+      "name": "norm_cert"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 144,
+      "kind": "def",
+      "name": "parse_stalkerware"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 177,
+      "kind": "def",
+      "name": "src_stalkerware"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 194,
+      "kind": "def",
+      "name": "valid_map"
+    },
+    {
+      "path": "av-db/build_db.py",
+      "line": 203,
+      "kind": "def",
+      "name": "main"
+    },
+    {
+      "path": "av-db/review_db.py",
+      "line": 18,
+      "kind": "def",
+      "name": "load"
+    },
+    {
+      "path": "av-db/review_db.py",
+      "line": 26,
+      "kind": "def",
+      "name": "review"
+    },
+    {
+      "path": "av-db/review_db.py",
+      "line": 52,
+      "kind": "def",
+      "name": "main"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 35,
+      "kind": "def",
+      "name": "http"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 44,
+      "kind": "def",
+      "name": "load_seen"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 57,
+      "kind": "def",
+      "name": "add"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 68,
+      "kind": "def",
+      "name": "collect_benign"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 99,
+      "kind": "def",
+      "name": "db_hashes"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 109,
+      "kind": "def",
+      "name": "mb_hashes"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 127,
+      "kind": "class",
+      "name": "NotFound"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 131,
+      "kind": "def",
+      "name": "mb_download"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 163,
+      "kind": "def",
+      "name": "collect_malware"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 208,
+      "kind": "def",
+      "name": "merge_contrib"
+    },
+    {
+      "path": "ml/collect.py",
+      "line": 238,
+      "kind": "def",
+      "name": "main"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 32,
+      "kind": "def",
+      "name": "_automaton"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 47,
+      "kind": "def",
+      "name": "dex_hits"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 62,
+      "kind": "def",
+      "name": "manifest_hits"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 67,
+      "kind": "def",
+      "name": "numeric"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 96,
+      "kind": "def",
+      "name": "extract"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 123,
+      "kind": "def",
+      "name": "pack_bits"
+    },
+    {
+      "path": "ml/features.py",
+      "line": 131,
+      "kind": "def",
+      "name": "unpack_bits"
+    },
+    {
+      "path": "ml/pmlm.py",
+      "line": 21,
+      "kind": "def",
+      "name": "_s"
+    },
+    {
+      "path": "ml/pmlm.py",
+      "line": 26,
+      "kind": "def",
+      "name": "dump"
+    },
+    {
+      "path": "ml/pmlm.py",
+      "line": 45,
+      "kind": "def",
+      "name": "load"
+    },
+    {
+      "path": "ml/pmlm.py",
+      "line": 92,
+      "kind": "def",
+      "name": "predict"
+    },
+    {
+      "path": "ml/test_ml.py",
+      "line": 28,
+      "kind": "def",
+      "name": "make_apk"
+    },
+    {
+      "path": "ml/test_ml.py",
+      "line": 57,
+      "kind": "class",
+      "name": "T"
+    },
+    {
+      "path": "ml/test_ml.py",
+      "line": 202,
+      "kind": "def",
+      "name": "write_golden"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 26,
+      "kind": "def",
+      "name": "load_store"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 45,
+      "kind": "def",
+      "name": "matrices"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 61,
+      "kind": "def",
+      "name": "split_of"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 70,
+      "kind": "def",
+      "name": "rankdata"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 76,
+      "kind": "def",
+      "name": "auc"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 85,
+      "kind": "class",
+      "name": "Mlp"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 143,
+      "kind": "def",
+      "name": "fit"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 167,
+      "kind": "def",
+      "name": "metrics_at"
+    },
+    {
+      "path": "ml/train.py",
+      "line": 175,
+      "kind": "def",
+      "name": "main"
+    },
+    {
+      "path": "ml/vocab.py",
+      "line": 147,
+      "kind": "def",
+      "name": "vocab_hash"
+    }
+  ],
+  "dependencies": {
+    "app/src/main/java/app/payesh/AppUpdater.kt": [
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/MlDsa.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Pq.kt"
+    ],
+    "app/src/main/java/app/payesh/AvDb.kt": [
+      "app/src/main/java/app/payesh/MlDsa.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Pq.kt"
+    ],
+    "app/src/main/java/app/payesh/AvEngine.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/DeepScan.kt",
+      "app/src/main/java/app/payesh/NativeEngine.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Pq.kt"
+    ],
+    "app/src/main/java/app/payesh/AvGuard.kt": [
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvMl.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/NativeEngine.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/AvMl.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/EventLog.kt",
+      "app/src/main/java/app/payesh/MlFeatures.kt",
+      "app/src/main/java/app/payesh/MlModel.kt",
+      "app/src/main/java/app/payesh/Plog.kt"
+    ],
+    "app/src/main/java/app/payesh/AvState.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvGuard.kt",
+      "app/src/main/java/app/payesh/AvMl.kt",
+      "app/src/main/java/app/payesh/Dedup.kt",
+      "app/src/main/java/app/payesh/DeepScan.kt",
+      "app/src/main/java/app/payesh/EventLog.kt",
+      "app/src/main/java/app/payesh/GuardService.kt",
+      "app/src/main/java/app/payesh/MainActivity.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Secrets.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/AvUi.kt": [
+      "app/src/main/java/app/payesh/AppUpdater.kt",
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvGuard.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/Dedup.kt",
+      "app/src/main/java/app/payesh/DnsProxy.kt",
+      "app/src/main/java/app/payesh/History.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/NetScan.kt",
+      "app/src/main/java/app/payesh/Pq.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/Blocker.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/Pkt.kt",
+      "app/src/main/java/app/payesh/Plog.kt"
+    ],
+    "app/src/main/java/app/payesh/CleanerUi.kt": [
+      "app/src/main/java/app/payesh/Dedup.kt"
+    ],
+    "app/src/main/java/app/payesh/DashboardLive.kt": [
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvGuard.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/DashboardSync.kt",
+      "app/src/main/java/app/payesh/Dedup.kt",
+      "app/src/main/java/app/payesh/History.kt",
+      "app/src/main/java/app/payesh/MainActivity.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Pq.kt",
+      "app/src/main/java/app/payesh/SysStats.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/DashboardSync.kt": [
+      "app/src/main/java/app/payesh/AvGuard.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/DashboardLive.kt",
+      "app/src/main/java/app/payesh/Pq.kt",
+      "app/src/main/java/app/payesh/Secrets.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/Dedup.kt": [
+      "app/src/main/java/app/payesh/Plog.kt"
+    ],
+    "app/src/main/java/app/payesh/DeepScan.kt": [
+      "app/src/main/java/app/payesh/AvEngine.kt"
+    ],
+    "app/src/main/java/app/payesh/DnsProxy.kt": [
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Pq.kt"
+    ],
+    "app/src/main/java/app/payesh/Firewall.kt": [
+      "app/src/main/java/app/payesh/EventLog.kt",
+      "app/src/main/java/app/payesh/PayeshVpnService.kt"
+    ],
+    "app/src/main/java/app/payesh/GuardService.kt": [
+      "app/src/main/java/app/payesh/AppUpdater.kt",
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvGuard.kt",
+      "app/src/main/java/app/payesh/AvMl.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/DashboardLive.kt",
+      "app/src/main/java/app/payesh/DashboardSync.kt",
+      "app/src/main/java/app/payesh/Dedup.kt",
+      "app/src/main/java/app/payesh/Firewall.kt",
+      "app/src/main/java/app/payesh/MainActivity.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/NativeEngine.kt",
+      "app/src/main/java/app/payesh/NetScan.kt",
+      "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "app/src/main/java/app/payesh/Plog.kt"
+    ],
+    "app/src/main/java/app/payesh/History.kt": [
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/HistoryUi.kt": [
+      "app/src/main/java/app/payesh/History.kt"
+    ],
+    "app/src/main/java/app/payesh/MainActivity.kt": [
+      "app/src/main/java/app/payesh/AppLock.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/MainVM.kt": [
+      "app/src/main/java/app/payesh/DashboardLive.kt",
+      "app/src/main/java/app/payesh/SysStats.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/MlFeatures.kt": [
+      "app/src/main/java/app/payesh/MlModel.kt",
+      "app/src/main/java/app/payesh/NativeEngine.kt"
+    ],
+    "app/src/main/java/app/payesh/NetScan.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/DnsProxy.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/Sniff.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/PayeshVpnService.kt": [
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/Blocker.kt",
+      "app/src/main/java/app/payesh/DnsProxy.kt",
+      "app/src/main/java/app/payesh/Firewall.kt",
+      "app/src/main/java/app/payesh/History.kt",
+      "app/src/main/java/app/payesh/MainActivity.kt",
+      "app/src/main/java/app/payesh/NetScan.kt",
+      "app/src/main/java/app/payesh/Pkt.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/Sniff.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/PqSeal.kt": [
+      "app/src/main/java/app/payesh/Aead.kt"
+    ],
+    "app/src/main/java/app/payesh/ProtectionCards.kt": [
+      "app/src/main/java/app/payesh/AvMl.kt",
+      "app/src/main/java/app/payesh/Blocker.kt",
+      "app/src/main/java/app/payesh/EventLog.kt"
+    ],
+    "app/src/main/java/app/payesh/QuarantineUi.kt": [
+      "app/src/main/java/app/payesh/Firewall.kt",
+      "app/src/main/java/app/payesh/PayeshVpnService.kt",
+      "app/src/main/java/app/payesh/Vault.kt"
+    ],
+    "app/src/main/java/app/payesh/Secrets.kt": [
+      "app/src/main/java/app/payesh/Plog.kt"
+    ],
+    "app/src/main/java/app/payesh/Sniff.kt": [
+      "app/src/main/java/app/payesh/Pkt.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/SysMonitor.kt": [
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/NativeEngine.kt"
+    ],
+    "app/src/main/java/app/payesh/SysMonitorUi.kt": [
+      "app/src/main/java/app/payesh/History.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/SysMonitor.kt"
+    ],
+    "app/src/main/java/app/payesh/SysStats.kt": [
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/SysUi.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/AvState.kt",
+      "app/src/main/java/app/payesh/Dedup.kt",
+      "app/src/main/java/app/payesh/History.kt",
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/Plog.kt",
+      "app/src/main/java/app/payesh/SysStats.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/Tracker.kt": [
+      "app/src/main/java/app/payesh/NetScan.kt"
+    ],
+    "app/src/main/java/app/payesh/Ui.kt": [
+      "app/src/main/java/app/payesh/MainVM.kt",
+      "app/src/main/java/app/payesh/Tracker.kt"
+    ],
+    "app/src/main/java/app/payesh/Vault.kt": [
+      "app/src/main/java/app/payesh/Aead.kt",
+      "app/src/main/java/app/payesh/EventLog.kt",
+      "app/src/main/java/app/payesh/PqSeal.kt",
+      "app/src/main/java/app/payesh/VaultFormat.kt"
+    ],
+    "app/src/main/java/app/payesh/VaultFormat.kt": [
+      "app/src/main/java/app/payesh/Aead.kt"
+    ],
+    "app/src/main/java/app/payesh/VtCard.kt": [
+      "app/src/main/java/app/payesh/AvEngine.kt",
+      "app/src/main/java/app/payesh/AvState.kt"
+    ],
+    "app/src/test/java/app/payesh/BlockerTest.kt": [
+      "app/src/main/java/app/payesh/AvDb.kt",
+      "app/src/main/java/app/payesh/Blocker.kt",
+      "app/src/main/java/app/payesh/Pkt.kt",
+      "app/src/main/java/app/payesh/Sniff.kt"
+    ],
+    "app/src/test/java/app/payesh/MlTest.kt": [
+      "app/src/main/java/app/payesh/MlFeatures.kt",
+      "app/src/main/java/app/payesh/MlModel.kt"
+    ],
+    "app/src/test/java/app/payesh/PktTest.kt": [
+      "app/src/main/java/app/payesh/Pkt.kt"
+    ],
+    "app/src/test/java/app/payesh/QuarantineTest.kt": [
+      "app/src/main/java/app/payesh/Aead.kt",
+      "app/src/main/java/app/payesh/Firewall.kt",
+      "app/src/main/java/app/payesh/PqSeal.kt",
+      "app/src/main/java/app/payesh/VaultFormat.kt"
+    ]
+  },
+  "workflows": [
+    {
+      "path": ".github/workflows/build.yml",
+      "name": "Build APK",
+      "write_permissions": [
+        {
+          "scope": "contents",
+          "line": 9
+        }
+      ],
+      "schedules": [],
+      "secrets": [
+        {
+          "name": "KEYSTORE_BASE64",
+          "line": 58
+        },
+        {
+          "name": "KEYSTORE_PASSWORD",
+          "line": 59
+        },
+        {
+          "name": "AV_MLDSA_KEY",
+          "line": 76
+        }
+      ],
+      "continue_on_error": [
+        33,
+        42,
+        70,
+        104
+      ],
+      "unpinned_actions": [
+        {
+          "action": "actions/checkout@v4",
+          "line": 18
+        },
+        {
+          "action": "actions/setup-java@v4",
+          "line": 19
+        },
+        {
+          "action": "dtolnay/rust-toolchain@stable",
+          "line": 23
+        },
+        {
+          "action": "Swatinem/rust-cache@v2",
+          "line": 26
+        },
+        {
+          "action": "gradle/actions/setup-gradle@v4",
+          "line": 53
+        },
+        {
+          "action": "actions/upload-artifact@v4",
+          "line": 109
+        },
+        {
+          "action": "actions/upload-artifact@v4",
+          "line": 113
+        }
+      ],
+      "triggers": [
+        "push",
+        "workflow_dispatch"
+      ]
+    },
+    {
+      "path": ".github/workflows/security.yml",
+      "name": "Security checks",
+      "write_permissions": [],
+      "schedules": [
+        {
+          "cron": "17 4 * * 1",
+          "line": 4
+        }
+      ],
+      "secrets": [],
+      "continue_on_error": [],
+      "unpinned_actions": [
+        {
+          "action": "actions/checkout@v4",
+          "line": 20
+        },
+        {
+          "action": "dtolnay/rust-toolchain@stable",
+          "line": 21
+        },
+        {
+          "action": "actions/upload-artifact@v4",
+          "line": 29
+        }
+      ],
+      "triggers": [
+        "schedule",
+        "push",
+        "workflow_dispatch"
+      ]
+    },
+    {
+      "path": ".github/workflows/train-ml.yml",
+      "name": "Train ML model",
+      "write_permissions": [
+        {
+          "scope": "contents",
+          "line": 17
+        }
+      ],
+      "schedules": [
+        {
+          "cron": "30 3 1 * *",
+          "line": 15
+        }
+      ],
+      "secrets": [
+        {
+          "name": "ABUSECH_AUTH_KEY",
+          "line": 52
+        },
+        {
+          "name": "AV_SIGNING_KEY",
+          "line": 77
+        },
+        {
+          "name": "AV_MLDSA_KEY",
+          "line": 89
+        }
+      ],
+      "continue_on_error": [
+        50
+      ],
+      "unpinned_actions": [
+        {
+          "action": "actions/checkout@v4",
+          "line": 26
+        },
+        {
+          "action": "actions/setup-python@v5",
+          "line": 30
+        },
+        {
+          "action": "actions/upload-artifact@v4",
+          "line": 113
+        }
+      ],
+      "triggers": [
+        "workflow_dispatch",
+        "schedule"
+      ]
+    },
+    {
+      "path": ".github/workflows/update-av-db.yml",
+      "name": "Update AV database",
+      "write_permissions": [
+        {
+          "scope": "contents",
+          "line": 12
+        }
+      ],
+      "schedules": [
+        {
+          "cron": "17 */6 * * *",
+          "line": 4
+        }
+      ],
+      "secrets": [
+        {
+          "name": "ABUSECH_AUTH_KEY",
+          "line": 39
+        },
+        {
+          "name": "AV_SIGNING_KEY",
+          "line": 54
+        },
+        {
+          "name": "AV_MLDSA_KEY",
+          "line": 69
+        }
+      ],
+      "continue_on_error": [],
+      "unpinned_actions": [
+        {
+          "action": "actions/checkout@v4",
+          "line": 20
+        },
+        {
+          "action": "actions/setup-python@v5",
+          "line": 24
+        }
+      ],
+      "triggers": [
+        "schedule",
+        "workflow_dispatch"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "path": "app/src/main/rust/src/engine.rs",
+      "count": 7
+    },
+    {
+      "path": "app/src/main/rust/src/sysinfo.rs",
+      "count": 9
+    },
+    {
+      "path": "app/src/test/java/app/payesh/BlockerTest.kt",
+      "count": 5
+    },
+    {
+      "path": "app/src/test/java/app/payesh/MlTest.kt",
+      "count": 5
+    },
+    {
+      "path": "app/src/test/java/app/payesh/PktTest.kt",
+      "count": 4
+    },
+    {
+      "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
+      "count": 10
+    },
+    {
+      "path": "ml/test_ml.py",
+      "count": 8
+    }
+  ],
+  "missing_references": [
+    {
+      "ref": "av-db/ai/ai_intel.py",
+      "path": "av-db/build_db.py",
+      "line": 209
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PIB Browser Bridge",
+  "version": "0.1.0",
+  "description": "Sends a PIB prompt to one AI chat tab you choose, only when you confirm. No API, no cookies, no passwords.",
+  "permissions": ["sidePanel", "scripting", "storage"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "PIB" },
+  "side_panel": { "default_path": "panel.html" }
+}

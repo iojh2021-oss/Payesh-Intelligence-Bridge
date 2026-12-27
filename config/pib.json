@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/iojh2021-oss/payesh",
+  "mainBranch": "main",
+  "dbBranch": "av-db",
+  "modelBranch": "ml-model",
+  "pinnedKeys": {
+    "app/src/main/assets/av-pub.pem": "5678105eb376b39e173358b4e5463393a5a5453f1f06e030143902cc6c1ac4c7",
+    "app/src/main/assets/av-pub-mldsa65.pem": "fcb14b5155b1fe33da31ecef20966c397e9adbd9da259fa4628c179567b2ab4c"
+  }
+}

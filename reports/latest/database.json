@@ -1,0 +1,173 @@
+{
+  "problems": [],
+  "warnings": [
+    "source ai-intel: empty"
+  ],
+  "signatures": {
+    "ecdsa": {
+      "status": "valid",
+      "bytes": 71
+    },
+    "mldsa65": {
+      "status": "valid",
+      "bytes": 3309
+    }
+  },
+  "counts": {
+    "hashes": 4252,
+    "packages": 615,
+    "certs": 473,
+    "domains": 8388,
+    "entry_names": 7,
+    "patterns": 0,
+    "rules": 9
+  },
+  "sources": [
+    {
+      "name": "MalwareBazaar",
+      "status": "ok",
+      "count": 70,
+      "new": 2
+    },
+    {
+      "name": "stalkerware-indicators",
+      "status": "ok",
+      "count": 5245
+    },
+    {
+      "name": "ThreatFox",
+      "status": "ok",
+      "count": 1683,
+      "history": 7545
+    },
+    {
+      "name": "ai-intel",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "name": "custom.json",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "schema": 2,
+  "version": 157,
+  "generated": "2026-12-26T23:47:33Z",
+  "min_app": 1,
+  "size": 829948,
+  "sha256": "a429324dc0a68624476f67ccfa0e8dbdd6dd197ea13f4c5dd2140735e43ac587",
+  "checksum": {
+    "manifest": true,
+    "size": true,
+    "checksums_txt": true
+  },
+  "manifest_counts": {
+    "hashes": 4252,
+    "packages": 615,
+    "certs": 473,
+    "domains": 8388,
+    "entry_names": 7,
+    "patterns": 0,
+    "rules": 9
+  },
+  "app_parser_dropped": {
+    "hashes": 0,
+    "packages": 0,
+    "certs": 0,
+    "domains": 0,
+    "entry_names": 0,
+    "patterns": 0
+  },
+  "commit": "a756dcb2527f85df9528e69b13af51e92ba87e54",
+  "previous": {
+    "commit": "1032dc85fa945b6391fb2a288c9804f27ec822f3",
+    "version": 156,
+    "diff": {
+      "hashes": {
+        "before": 4250,
+        "after": 4252,
+        "added": 2,
+        "removed": 0,
+        "sample_added": [
+          "a3fb768e9aa1dd37a6f5ffb1dfd5af392a0356a6c067a5e671ba7271a4d915eb",
+          "500d8d38fa415a235c8bf80ca5ae001ceade569b9e046a7d8758ea06058f71c4"
+        ],
+        "sample_removed": [],
+        "alert": false
+      },
+      "packages": {
+        "before": 615,
+        "after": 615,
+        "added": 0,
+        "removed": 0,
+        "sample_added": [],
+        "sample_removed": [],
+        "alert": false
+      },
+      "certs": {
+        "before": 473,
+        "after": 473,
+        "added": 0,
+        "removed": 0,
+        "sample_added": [],
+        "sample_removed": [],
+        "alert": false
+      },
+      "domains": {
+        "before": 8386,
+        "after": 8388,
+        "added": 2,
+        "removed": 0,
+        "sample_added": [
+          "l4.boyabet.net",
+          "api.cloverleaff.win"
+        ],
+        "sample_removed": [],
+        "alert": false
+      },
+      "entry_names": {
+        "before": 7,
+        "after": 7,
+        "added": 0,
+        "removed": 0,
+        "sample_added": [],
+        "sample_removed": [],
+        "alert": false
+      },
+      "patterns": {
+        "before": 0,
+        "after": 0,
+        "added": 0,
+        "removed": 0,
+        "sample_added": [],
+        "sample_removed": [],
+        "alert": false
+      },
+      "rules": {
+        "before": 9,
+        "after": 9,
+        "added": 0,
+        "removed": 0,
+        "sample_added": [],
+        "sample_removed": [],
+        "alert": false
+      }
+    }
+  },
+  "bundled_asset": {
+    "version": 1,
+    "updated": "2026-10-21T03:17:19Z",
+    "counts": {
+      "hashes": 0,
+      "packages": 0,
+      "certs": 0,
+      "domains": 0,
+      "entry_names": 7,
+      "patterns": 0,
+      "rules": 9
+    },
+    "same_as_live": false,
+    "note": "Asset on the main branch. A built APK may contain a different database (the CI bundling step is best-effort); inspect the APK to know."
+  }
+}
