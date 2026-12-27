@@ -6,7 +6,7 @@
   "signatures": {
     "ecdsa": {
       "status": "valid",
-      "bytes": 71
+      "bytes": 70
     },
     "mldsa65": {
       "status": "valid",
@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4252,
+    "hashes": 4292,
     "packages": 615,
     "certs": 473,
-    "domains": 8388,
+    "domains": 8403,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 70,
-      "new": 2
+      "count": 95,
+      "new": 32
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1683,
-      "history": 7545
+      "count": 1080,
+      "history": 7553
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 157,
-  "generated": "2026-12-26T23:47:33Z",
+  "version": 159,
+  "generated": "2026-12-27T13:15:28Z",
   "min_app": 1,
-  "size": 829948,
-  "sha256": "a429324dc0a68624476f67ccfa0e8dbdd6dd197ea13f4c5dd2140735e43ac587",
+  "size": 833887,
+  "sha256": "401cd3cd01b868e2acf5dbfc669ef0e5a7d1d2f395ac75152931272110b8568b",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4252,
+    "hashes": 4292,
     "packages": 615,
     "certs": 473,
-    "domains": 8388,
+    "domains": 8403,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,19 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "a756dcb2527f85df9528e69b13af51e92ba87e54",
+  "commit": "00ac48e658c5f5f9311ff562a5137983a740cdd7",
   "previous": {
-    "commit": "1032dc85fa945b6391fb2a288c9804f27ec822f3",
-    "version": 156,
+    "commit": "7849a6f8d54416c7b170fd21165e2f1549580ab1",
+    "version": 158,
     "diff": {
       "hashes": {
-        "before": 4250,
-        "after": 4252,
-        "added": 2,
+        "before": 4260,
+        "after": 4292,
+        "added": 32,
         "removed": 0,
         "sample_added": [
-          "a3fb768e9aa1dd37a6f5ffb1dfd5af392a0356a6c067a5e671ba7271a4d915eb",
-          "500d8d38fa415a235c8bf80ca5ae001ceade569b9e046a7d8758ea06058f71c4"
+          "c19363d44926d979c6cabd35b93be1277ae275784c986d5d0b9442fc5d81c8ac",
+          "1b4d5ff6efba4b6bb2fc8e07f748dc2466255bff1c3377e6d75f4c4233109418",
+          "b006185a11fbf0ed20762913f6156eef27c37fc068059ceb6ccbdd3ef4f8d648",
+          "dd40c34dc77904c5a5b75abacd06ea20a50dd048065eed7bc83f8fbd56dec996",
+          "b9cf448c2ea46d4e8c9b7838581da0a1fdd8be57bbb74e9c03374fa24b000bf8"
         ],
         "sample_removed": [],
         "alert": false
@@ -115,13 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 8386,
-        "after": 8388,
-        "added": 2,
+        "before": 8394,
+        "after": 8403,
+        "added": 9,
         "removed": 0,
         "sample_added": [
-          "l4.boyabet.net",
-          "api.cloverleaff.win"
+          "rkk55.org",
+          "o.rkk55.org",
+          "wiw.brobet177.org",
+          "v.deutschland-zahlung.net",
+          "irc.de-zahlung.eu"
         ],
         "sample_removed": [],
         "alert": false
