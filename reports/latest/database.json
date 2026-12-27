@@ -6,7 +6,7 @@
   "signatures": {
     "ecdsa": {
       "status": "valid",
-      "bytes": 70
+      "bytes": 72
     },
     "mldsa65": {
       "status": "valid",
@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4292,
+    "hashes": 4315,
     "packages": 615,
     "certs": 473,
-    "domains": 8403,
+    "domains": 8415,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 95,
-      "new": 32
+      "count": 112,
+      "new": 23
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1080,
-      "history": 7553
+      "count": 1073,
+      "history": 7562
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 159,
-  "generated": "2026-12-27T13:15:28Z",
+  "version": 160,
+  "generated": "2026-12-27T22:15:34Z",
   "min_app": 1,
-  "size": 833887,
-  "sha256": "401cd3cd01b868e2acf5dbfc669ef0e5a7d1d2f395ac75152931272110b8568b",
+  "size": 836367,
+  "sha256": "79409993bff925434d75dbb54074daa070b9995abec128d0603ee7de62efb3dd",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4292,
+    "hashes": 4315,
     "packages": 615,
     "certs": 473,
-    "domains": 8403,
+    "domains": 8415,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "00ac48e658c5f5f9311ff562a5137983a740cdd7",
+  "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b",
   "previous": {
-    "commit": "7849a6f8d54416c7b170fd21165e2f1549580ab1",
-    "version": 158,
+    "commit": "00ac48e658c5f5f9311ff562a5137983a740cdd7",
+    "version": 159,
     "diff": {
       "hashes": {
-        "before": 4260,
-        "after": 4292,
-        "added": 32,
+        "before": 4292,
+        "after": 4315,
+        "added": 23,
         "removed": 0,
         "sample_added": [
-          "c19363d44926d979c6cabd35b93be1277ae275784c986d5d0b9442fc5d81c8ac",
-          "1b4d5ff6efba4b6bb2fc8e07f748dc2466255bff1c3377e6d75f4c4233109418",
-          "b006185a11fbf0ed20762913f6156eef27c37fc068059ceb6ccbdd3ef4f8d648",
-          "dd40c34dc77904c5a5b75abacd06ea20a50dd048065eed7bc83f8fbd56dec996",
-          "b9cf448c2ea46d4e8c9b7838581da0a1fdd8be57bbb74e9c03374fa24b000bf8"
+          "b367b3e1f5733780bc90b8f486d49395e37a5516799ccab43c63533a3f10f19f",
+          "b41fcef24c594210199d98e1293fe2105ac676f4a9352bb515ac063db42424fa",
+          "cfc3bfef17425c58fdad20546bff3be3109919d73eed5336187a52933596da31",
+          "e757755c416bb7e4bd1823b85d1fa5662775108859a4ccb4b1b0bc0edbc87472",
+          "6898fa6b99d962f91ec9613070189a5a4caeb7c985864dbdfa486b79455ceac9"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 8394,
-        "after": 8403,
-        "added": 9,
+        "before": 8403,
+        "after": 8415,
+        "added": 12,
         "removed": 0,
         "sample_added": [
-          "rkk55.org",
-          "o.rkk55.org",
-          "wiw.brobet177.org",
-          "v.deutschland-zahlung.net",
-          "irc.de-zahlung.eu"
+          "painisbeauty.duckdns.org",
+          "wv.brobet177.org",
+          "popularcommunitypic.com",
+          "yourworknewspapper.com",
+          "youmustviewitnow.com"
         ],
         "sample_removed": [],
         "alert": false
