@@ -296,7 +296,7 @@
     },
     {
       "path": "app/src/main/java/app/payesh/ProtectionCards.kt",
-      "size": 6567,
+      "size": 6603,
       "lines": 102,
       "area": "android-ui"
     },
@@ -311,6 +311,12 @@
       "size": 3685,
       "lines": 80,
       "area": "quarantine-crypto"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SecurityReport.kt",
+      "size": 3607,
+      "lines": 56,
+      "area": "android-other"
     },
     {
       "path": "app/src/main/java/app/payesh/Sniff.kt",
@@ -720,6 +726,7 @@
     "app/src/main/java/app/payesh/ProtectionCards.kt": 102,
     "app/src/main/java/app/payesh/QuarantineUi.kt": 344,
     "app/src/main/java/app/payesh/Secrets.kt": 80,
+    "app/src/main/java/app/payesh/SecurityReport.kt": 56,
     "app/src/main/java/app/payesh/Sniff.kt": 109,
     "app/src/main/java/app/payesh/Splash.kt": 74,
     "app/src/main/java/app/payesh/SysMonitor.kt": 270,
@@ -1266,6 +1273,12 @@
       "line": 21,
       "kind": "object",
       "name": "Secrets"
+    },
+    {
+      "path": "app/src/main/java/app/payesh/SecurityReport.kt",
+      "line": 15,
+      "kind": "object",
+      "name": "SecurityReport"
     },
     {
       "path": "app/src/main/java/app/payesh/Sniff.kt",
@@ -2360,7 +2373,8 @@
     "app/src/main/java/app/payesh/ProtectionCards.kt": [
       "app/src/main/java/app/payesh/AvMl.kt",
       "app/src/main/java/app/payesh/Blocker.kt",
-      "app/src/main/java/app/payesh/EventLog.kt"
+      "app/src/main/java/app/payesh/EventLog.kt",
+      "app/src/main/java/app/payesh/SecurityReport.kt"
     ],
     "app/src/main/java/app/payesh/QuarantineUi.kt": [
       "app/src/main/java/app/payesh/Firewall.kt",

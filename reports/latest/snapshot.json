@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "taken_at": "2026-12-27T22:39:25.031Z",
+  "taken_at": "2026-12-28T07:25:00.253Z",
   "source": "https://github.com/iojh2021-oss/payesh",
   "main": {
     "branch": "main",
-    "sha": "8c453fffa2b76f6e25dc27404802489efdfab7df",
-    "date": "2026-12-27T03:16:19+03:30",
-    "subject": "Add rule-based database review [skip ci]"
+    "sha": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+    "date": "2026-12-28T07:00:32+03:30",
+    "subject": "گزارش امنیتی"
   },
   "db": {
     "branch": "av-db",
-    "sha": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b",
-    "date": "2026-12-27T22:15:34Z",
+    "sha": "b41b082651b6628d7f48c618528a958ac98c08f7",
+    "date": "2026-12-28T06:30:12Z",
     "subject": "Update AV database"
   },
   "model": {
@@ -25,5 +25,5 @@
   "attention": [
     "source ai-intel: empty"
   ],
-  "file_count": 111
+  "file_count": 112
 }

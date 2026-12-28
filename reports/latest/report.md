@@ -1,11 +1,11 @@
 # گزارش PIB
-زمان: 2026-12-27T22:39:25.031Z
+زمان: 2026-12-28T07:25:00.253Z
 وضعیت: **attention**
 
 | شاخه | SHA | تاریخ commit | پیام |
 |---|---|---|---|
-| main | 8c453fffa2b76f6e25dc27404802489efdfab7df | 2026-12-27T03:16:19+03:30 | Add rule-based database review [skip ci] |
-| av-db | babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b | 2026-12-27T22:15:34Z | Update AV database |
+| main | 7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7 | 2026-12-28T07:00:32+03:30 | گزارش امنیتی |
+| av-db | b41b082651b6628d7f48c618528a958ac98c08f7 | 2026-12-28T06:30:12Z | Update AV database |
 | ml-model | bfeb8e871809303d5166dac2e432e0cae90d1fdc | 2026-12-13T19:22:17Z | Publish model |
 
 ## موارد توقف
@@ -17,31 +17,31 @@
 ## دیتابیس تهدید (av-db)
 | فیلد | مقدار |
 |---|---|
-| version | 160 |
+| version | 161 |
 | schema | 2 |
-| generated | 2026-12-27T22:15:34Z |
+| generated | 2026-12-28T06:30:12Z |
 | min_app | 1 |
-| size | 836367 |
-| sha256 | 79409993bff925434d75dbb54074daa070b9995abec128d0603ee7de62efb3dd |
+| size | 845775 |
+| sha256 | 969a675182d710b808d9230d279b7d63dedb2e58dac682505af782b6f45a3b39 |
 | checksum | {"manifest":true,"size":true,"checksums_txt":true} |
 | ECDSA | valid |
 | ML-DSA-65 | valid |
 
 | دسته | تعداد | افزوده | حذف‌شده | نادیده در اپ |
 |---|---|---|---|---|
-| hashes | 4315 | 23 | 0 | 0 |
+| hashes | 4417 | 102 | 0 | 0 |
 | packages | 615 | 0 | 0 | 0 |
 | certs | 473 | 0 | 0 | 0 |
-| domains | 8415 | 12 | 0 | 0 |
+| domains | 8433 | 18 | 0 | 0 |
 | entry_names | 7 | 0 | 0 | 0 |
 | patterns | 0 | 0 | 0 | 0 |
 | rules | 9 | 0 | 0 | — |
 
 | منبع | وضعیت | تعداد |
 |---|---|---|
-| MalwareBazaar | ok | 112 |
+| MalwareBazaar | ok | 196 |
 | stalkerware-indicators | ok | 5245 |
-| ThreatFox | ok | 1073 |
+| ThreatFox | ok | 1027 |
 | ai-intel | empty | 0 |
 | custom.json | ok | 0 |
 
@@ -52,7 +52,8 @@ asset روی main: نسخهٔ 1 (متفاوت از دیتابیس live). محت�
 ارقام خوداظهاری pipeline: AUC=0.9990984899707009, TPR=0.9310344827586207, FPR=0.006535947712418301
 
 ## تغییرات main نسبت به تحلیل قبلی
-- موردی نیست
+- M app/src/main/java/app/payesh/ProtectionCards.kt — حساس: Kotlin source
+- A app/src/main/java/app/payesh/SecurityReport.kt — حساس: Kotlin source
 
 ## workflowها
 | فایل | مجوز write | cron | secretها | continue-on-error (خط) | actionهای بدون SHA |

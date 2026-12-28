@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "main_sha": "8c453fffa2b76f6e25dc27404802489efdfab7df",
-  "db_sha": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b",
-  "db_version": 160,
+  "main_sha": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+  "db_sha": "b41b082651b6628d7f48c618528a958ac98c08f7",
+  "db_version": 161,
   "facts": [
     {
       "id": "F0001",
       "area": "repo",
-      "text": "111 files on main; last commit: Add rule-based database review [skip ci] (2026-12-27T03:16:19+03:30)",
+      "text": "112 files on main; last commit: گزارش امنیتی (2026-12-28T07:00:32+03:30)",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "README.md",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -22,12 +22,12 @@
       "area": "code",
       "text": "area ci: .github/dependabot.yml, .github/workflows/build.yml, .github/workflows/security.yml, .github/workflows/train-ml.yml, .github/workflows/update-av-db.yml",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/dependabot.yml",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -35,12 +35,12 @@
       "area": "code",
       "text": "area other: .gitignore, app/src/main/assets/av-db.json, app/src/main/assets/av-pub-mldsa65.pem, app/src/main/assets/av-pub.pem, app/src/main/res/drawable/ic_fg.xml, app/src/main/res/drawable/ic_mono.xml, app/src/main/res/drawable/ic_notif.xml, app/src/main/res/drawable/logo_alien.xml, app/src/main/res/drawable/logo_head.xml, app/src/main/res/drawable/logo_mouth.xml, app/src/main/res/drawable/logo_teeth.xml, app/src/main/res/mipmap-anydpi/ic_launcher.xml, app/src/main/res/mipmap-anydpi/ic_launcher_round.xml, app/src/main/res/values/colors.xml, app/src/main/res/values/strings.xml, app/src/main/res/values/themes.xml",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".gitignore",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -48,12 +48,12 @@
       "area": "code",
       "text": "area docs: PRIVACY.md, README.md, SECURITY.md, ml/README.md, ml/contrib/README.md",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "PRIVACY.md",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -61,12 +61,12 @@
       "area": "code",
       "text": "area build: app/build.gradle.kts, app/proguard-rules.pro, app/src/main/AndroidManifest.xml, build.gradle.kts, gradle.properties, settings.gradle.kts",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/build.gradle.kts",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -74,12 +74,12 @@
       "area": "code",
       "text": "area quarantine-crypto: app/src/main/java/app/payesh/Aead.kt, app/src/main/java/app/payesh/AppLock.kt, app/src/main/java/app/payesh/PqSeal.kt, app/src/main/java/app/payesh/QuarantineUi.kt, app/src/main/java/app/payesh/Secrets.kt, app/src/main/java/app/payesh/Vault.kt, app/src/main/java/app/payesh/VaultFormat.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Aead.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -87,12 +87,12 @@
       "area": "code",
       "text": "area db-update-signature: app/src/main/java/app/payesh/AppUpdater.kt, app/src/main/java/app/payesh/AvDb.kt, app/src/main/java/app/payesh/Pq.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AppUpdater.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -100,12 +100,12 @@
       "area": "code",
       "text": "area antivirus-engine: app/src/main/java/app/payesh/AvEngine.kt, app/src/main/java/app/payesh/AvState.kt, app/src/main/java/app/payesh/Dedup.kt, app/src/main/java/app/payesh/DeepScan.kt, app/src/main/java/app/payesh/NativeEngine.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvEngine.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -113,12 +113,12 @@
       "area": "code",
       "text": "area realtime-guard: app/src/main/java/app/payesh/AvGuard.kt, app/src/main/java/app/payesh/GuardService.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvGuard.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -126,12 +126,12 @@
       "area": "code",
       "text": "area ml: app/src/main/java/app/payesh/AvMl.kt, app/src/main/java/app/payesh/MlDsa.kt, app/src/main/java/app/payesh/MlFeatures.kt, app/src/main/java/app/payesh/MlModel.kt, ml/collect.py, ml/features.py, ml/pmlm.py, ml/train.py, ml/vocab.py",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvMl.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -139,12 +139,12 @@
       "area": "code",
       "text": "area android-ui: app/src/main/java/app/payesh/AvUi.kt, app/src/main/java/app/payesh/CleanerUi.kt, app/src/main/java/app/payesh/HistoryUi.kt, app/src/main/java/app/payesh/MainActivity.kt, app/src/main/java/app/payesh/MainVM.kt, app/src/main/java/app/payesh/Nav.kt, app/src/main/java/app/payesh/ProtectionCards.kt, app/src/main/java/app/payesh/Splash.kt, app/src/main/java/app/payesh/SysMonitorUi.kt, app/src/main/java/app/payesh/SysUi.kt, app/src/main/java/app/payesh/Ui.kt, app/src/main/java/app/payesh/VtCard.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -152,25 +152,25 @@
       "area": "code",
       "text": "area network-vpn: app/src/main/java/app/payesh/Blocker.kt, app/src/main/java/app/payesh/DnsProxy.kt, app/src/main/java/app/payesh/Firewall.kt, app/src/main/java/app/payesh/NetScan.kt, app/src/main/java/app/payesh/PayeshVpnService.kt, app/src/main/java/app/payesh/Pkt.kt, app/src/main/java/app/payesh/Sniff.kt, app/src/main/java/app/payesh/Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Blocker.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
       "id": "F0013",
       "area": "code",
-      "text": "area android-other: app/src/main/java/app/payesh/DashboardLive.kt, app/src/main/java/app/payesh/DashboardSync.kt, app/src/main/java/app/payesh/EventLog.kt, app/src/main/java/app/payesh/History.kt, app/src/main/java/app/payesh/Plog.kt, app/src/main/java/app/payesh/SysMonitor.kt, app/src/main/java/app/payesh/SysStats.kt",
+      "text": "area android-other: app/src/main/java/app/payesh/DashboardLive.kt, app/src/main/java/app/payesh/DashboardSync.kt, app/src/main/java/app/payesh/EventLog.kt, app/src/main/java/app/payesh/History.kt, app/src/main/java/app/payesh/Plog.kt, app/src/main/java/app/payesh/SecurityReport.kt, app/src/main/java/app/payesh/SysMonitor.kt, app/src/main/java/app/payesh/SysStats.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/DashboardLive.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -178,12 +178,12 @@
       "area": "code",
       "text": "area rust-engine: app/src/main/rust/Cargo.lock, app/src/main/rust/Cargo.toml, app/src/main/rust/src/engine.rs, app/src/main/rust/src/integrity.rs, app/src/main/rust/src/lib.rs, app/src/main/rust/src/sysinfo.rs, app/src/main/rust/src/watch.rs",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/rust/Cargo.lock",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -191,12 +191,12 @@
       "area": "code",
       "text": "area tests: app/src/test/java/app/payesh/BlockerTest.kt, app/src/test/java/app/payesh/MlTest.kt, app/src/test/java/app/payesh/PktTest.kt, app/src/test/java/app/payesh/QuarantineTest.kt, app/src/test/resources/golden-apk.zip, app/src/test/resources/golden.pmlm, app/src/test/resources/golden.txt, ml/test_ml.py",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/BlockerTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -204,12 +204,12 @@
       "area": "code",
       "text": "area database-pipeline: av-db/build_db.py, av-db/custom.json, av-db/pq/av-pub-mldsa65.pem, av-db/review_db.py, av-db/tools/enable_pq_enforcement.sh, av-db/tools/mldsa-sign.sh, av-db/tools/setup_pq_signing.sh, av-db/tools/setup_signing.sh",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "av-db/build_db.py",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -217,12 +217,12 @@
       "area": "code",
       "text": "area tools: tools/make-keystore.sh, tools/make-sbom.py, tools/termux-push.sh",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "tools/make-keystore.sh",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -230,12 +230,12 @@
       "area": "code",
       "text": "AppUpdater.kt references AvState.kt, MainVM.kt, MlDsa.kt, Plog.kt, Pq.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AppUpdater.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -243,12 +243,12 @@
       "area": "code",
       "text": "AvDb.kt references MlDsa.kt, Plog.kt, Pq.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvDb.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -256,12 +256,12 @@
       "area": "code",
       "text": "AvEngine.kt references AvDb.kt, AvState.kt, DeepScan.kt, NativeEngine.kt, Plog.kt, Pq.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvEngine.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -269,12 +269,12 @@
       "area": "code",
       "text": "AvGuard.kt references AvEngine.kt, AvMl.kt, AvState.kt, NativeEngine.kt, Plog.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvGuard.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -282,12 +282,12 @@
       "area": "code",
       "text": "AvMl.kt references AvDb.kt, AvEngine.kt, AvState.kt, EventLog.kt, MlFeatures.kt, MlModel.kt, Plog.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvMl.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -295,12 +295,12 @@
       "area": "code",
       "text": "AvState.kt references AvDb.kt, AvEngine.kt, AvGuard.kt, AvMl.kt, Dedup.kt, DeepScan.kt, EventLog.kt, GuardService.kt, MainActivity.kt, Plog.kt, Secrets.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvState.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -308,12 +308,12 @@
       "area": "code",
       "text": "AvUi.kt references AppUpdater.kt, AvDb.kt, AvEngine.kt, AvGuard.kt, AvState.kt, Dedup.kt, DnsProxy.kt, History.kt, MainVM.kt, NetScan.kt, Pq.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/AvUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -321,12 +321,12 @@
       "area": "code",
       "text": "Blocker.kt references AvDb.kt, AvState.kt, Pkt.kt, Plog.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Blocker.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -334,12 +334,12 @@
       "area": "code",
       "text": "CleanerUi.kt references Dedup.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/CleanerUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -347,12 +347,12 @@
       "area": "code",
       "text": "DashboardLive.kt references AvEngine.kt, AvGuard.kt, AvState.kt, DashboardSync.kt, Dedup.kt, History.kt, MainActivity.kt, MainVM.kt, Plog.kt, Pq.kt, SysStats.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/DashboardLive.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -360,12 +360,12 @@
       "area": "code",
       "text": "DashboardSync.kt references AvGuard.kt, AvState.kt, DashboardLive.kt, Pq.kt, Secrets.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/DashboardSync.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -373,12 +373,12 @@
       "area": "code",
       "text": "Dedup.kt references Plog.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Dedup.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -386,12 +386,12 @@
       "area": "code",
       "text": "DeepScan.kt references AvEngine.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/DeepScan.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -399,12 +399,12 @@
       "area": "code",
       "text": "DnsProxy.kt references Plog.kt, Pq.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/DnsProxy.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -412,12 +412,12 @@
       "area": "code",
       "text": "Firewall.kt references EventLog.kt, PayeshVpnService.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Firewall.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -425,12 +425,12 @@
       "area": "code",
       "text": "GuardService.kt references AppUpdater.kt, AvDb.kt, AvEngine.kt, AvGuard.kt, AvMl.kt, AvState.kt, DashboardLive.kt, DashboardSync.kt, Dedup.kt, Firewall.kt, MainActivity.kt, MainVM.kt, NativeEngine.kt, NetScan.kt, PayeshVpnService.kt, Plog.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/GuardService.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -438,12 +438,12 @@
       "area": "code",
       "text": "History.kt references MainVM.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/History.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -451,12 +451,12 @@
       "area": "code",
       "text": "HistoryUi.kt references History.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/HistoryUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -464,12 +464,12 @@
       "area": "code",
       "text": "MainActivity.kt references AppLock.kt, AvState.kt, MainVM.kt, PayeshVpnService.kt, Plog.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/MainActivity.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -477,12 +477,12 @@
       "area": "code",
       "text": "MainVM.kt references DashboardLive.kt, SysStats.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/MainVM.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -490,12 +490,12 @@
       "area": "code",
       "text": "MlFeatures.kt references MlModel.kt, NativeEngine.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/MlFeatures.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -503,12 +503,12 @@
       "area": "code",
       "text": "NetScan.kt references AvDb.kt, AvState.kt, DnsProxy.kt, MainVM.kt, Sniff.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/NetScan.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -516,12 +516,12 @@
       "area": "code",
       "text": "PayeshVpnService.kt references AvState.kt, Blocker.kt, DnsProxy.kt, Firewall.kt, History.kt, MainActivity.kt, NetScan.kt, Pkt.kt, Plog.kt, Sniff.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/PayeshVpnService.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -529,25 +529,25 @@
       "area": "code",
       "text": "PqSeal.kt references Aead.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/PqSeal.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
       "id": "F0042",
       "area": "code",
-      "text": "ProtectionCards.kt references AvMl.kt, Blocker.kt, EventLog.kt",
+      "text": "ProtectionCards.kt references AvMl.kt, Blocker.kt, EventLog.kt, SecurityReport.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/ProtectionCards.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -555,12 +555,12 @@
       "area": "code",
       "text": "QuarantineUi.kt references Firewall.kt, PayeshVpnService.kt, Vault.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/QuarantineUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -568,12 +568,12 @@
       "area": "code",
       "text": "Secrets.kt references Plog.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Secrets.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -581,12 +581,12 @@
       "area": "code",
       "text": "Sniff.kt references Pkt.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Sniff.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -594,12 +594,12 @@
       "area": "code",
       "text": "SysMonitor.kt references MainVM.kt, NativeEngine.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/SysMonitor.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -607,12 +607,12 @@
       "area": "code",
       "text": "SysMonitorUi.kt references History.kt, MainVM.kt, SysMonitor.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/SysMonitorUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -620,12 +620,12 @@
       "area": "code",
       "text": "SysStats.kt references Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/SysStats.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -633,12 +633,12 @@
       "area": "code",
       "text": "SysUi.kt references AvDb.kt, AvState.kt, Dedup.kt, History.kt, MainVM.kt, Plog.kt, SysStats.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/SysUi.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -646,12 +646,12 @@
       "area": "code",
       "text": "Tracker.kt references NetScan.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Tracker.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -659,12 +659,12 @@
       "area": "code",
       "text": "Ui.kt references MainVM.kt, Tracker.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Ui.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -672,12 +672,12 @@
       "area": "code",
       "text": "Vault.kt references Aead.kt, EventLog.kt, PqSeal.kt, VaultFormat.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/Vault.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -685,12 +685,12 @@
       "area": "code",
       "text": "VaultFormat.kt references Aead.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/VaultFormat.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -698,12 +698,12 @@
       "area": "code",
       "text": "VtCard.kt references AvEngine.kt, AvState.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/java/app/payesh/VtCard.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -711,12 +711,12 @@
       "area": "code",
       "text": "BlockerTest.kt references AvDb.kt, Blocker.kt, Pkt.kt, Sniff.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/BlockerTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -724,12 +724,12 @@
       "area": "code",
       "text": "MlTest.kt references MlFeatures.kt, MlModel.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/MlTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -737,12 +737,12 @@
       "area": "code",
       "text": "PktTest.kt references Pkt.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/PktTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -750,12 +750,12 @@
       "area": "code",
       "text": "QuarantineTest.kt references Aead.kt, Firewall.kt, PqSeal.kt, VaultFormat.kt",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -763,12 +763,12 @@
       "area": "test",
       "text": "7 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/rust/src/engine.rs",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -776,12 +776,12 @@
       "area": "test",
       "text": "9 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/rust/src/sysinfo.rs",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -789,12 +789,12 @@
       "area": "test",
       "text": "5 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/BlockerTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -802,12 +802,12 @@
       "area": "test",
       "text": "5 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/MlTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -815,12 +815,12 @@
       "area": "test",
       "text": "4 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/PktTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -828,12 +828,12 @@
       "area": "test",
       "text": "10 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/test/java/app/payesh/QuarantineTest.kt",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -841,12 +841,12 @@
       "area": "test",
       "text": "8 declared test(s); results are NOT known to PIB",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "ml/test_ml.py",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -854,12 +854,12 @@
       "area": "workflow",
       "text": "workflow \"Build APK\" triggers: push, workflow_dispatch",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 1,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -867,12 +867,12 @@
       "area": "workflow",
       "text": "grants contents: write",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 9,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -880,12 +880,12 @@
       "area": "workflow",
       "text": "step has continue-on-error: true (failure does not fail the job)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 33,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -893,12 +893,12 @@
       "area": "workflow",
       "text": "step has continue-on-error: true (failure does not fail the job)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 42,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -906,12 +906,12 @@
       "area": "workflow",
       "text": "step has continue-on-error: true (failure does not fail the job)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 70,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -919,12 +919,12 @@
       "area": "workflow",
       "text": "step has continue-on-error: true (failure does not fail the job)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 104,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -932,12 +932,12 @@
       "area": "workflow",
       "text": "uses secret named KEYSTORE_BASE64 (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 58,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -945,12 +945,12 @@
       "area": "workflow",
       "text": "uses secret named KEYSTORE_PASSWORD (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 59,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -958,12 +958,12 @@
       "area": "workflow",
       "text": "uses secret named AV_MLDSA_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 76,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -971,12 +971,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/checkout@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 18,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -984,12 +984,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/setup-java@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 19,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -997,12 +997,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: dtolnay/rust-toolchain@stable",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 23,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1010,12 +1010,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: Swatinem/rust-cache@v2",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 26,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1023,12 +1023,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: gradle/actions/setup-gradle@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 53,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1036,12 +1036,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/upload-artifact@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 109,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1049,12 +1049,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/upload-artifact@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/build.yml",
         "line": 113,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1062,12 +1062,12 @@
       "area": "workflow",
       "text": "workflow \"Security checks\" triggers: schedule, push, workflow_dispatch",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/security.yml",
         "line": 1,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1075,12 +1075,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/checkout@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/security.yml",
         "line": 20,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1088,12 +1088,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: dtolnay/rust-toolchain@stable",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/security.yml",
         "line": 21,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1101,12 +1101,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/upload-artifact@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/security.yml",
         "line": 29,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1114,12 +1114,12 @@
       "area": "workflow",
       "text": "workflow \"Train ML model\" triggers: workflow_dispatch, schedule",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 1,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1127,12 +1127,12 @@
       "area": "workflow",
       "text": "grants contents: write",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 17,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1140,12 +1140,12 @@
       "area": "workflow",
       "text": "step has continue-on-error: true (failure does not fail the job)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 50,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1153,12 +1153,12 @@
       "area": "workflow",
       "text": "uses secret named ABUSECH_AUTH_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 52,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1166,12 +1166,12 @@
       "area": "workflow",
       "text": "uses secret named AV_SIGNING_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 77,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1179,12 +1179,12 @@
       "area": "workflow",
       "text": "uses secret named AV_MLDSA_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 89,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1192,12 +1192,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/checkout@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 26,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1205,12 +1205,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/setup-python@v5",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 30,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1218,12 +1218,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/upload-artifact@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/train-ml.yml",
         "line": 113,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1231,12 +1231,12 @@
       "area": "workflow",
       "text": "workflow \"Update AV database\" triggers: schedule, workflow_dispatch",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 1,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1244,12 +1244,12 @@
       "area": "workflow",
       "text": "grants contents: write",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 12,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1257,12 +1257,12 @@
       "area": "workflow",
       "text": "uses secret named ABUSECH_AUTH_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 39,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1270,12 +1270,12 @@
       "area": "workflow",
       "text": "uses secret named AV_SIGNING_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 54,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1283,12 +1283,12 @@
       "area": "workflow",
       "text": "uses secret named AV_MLDSA_KEY (value is never read by PIB)",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 69,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1296,12 +1296,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/checkout@v4",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 20,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1309,12 +1309,12 @@
       "area": "workflow",
       "text": "action pinned by tag/branch, not commit SHA: actions/setup-python@v5",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": ".github/workflows/update-av-db.yml",
         "line": 24,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1322,38 +1322,38 @@
       "area": "code",
       "text": "mentions av-db/ai/ai_intel.py, which is not in the main tree",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "av-db/build_db.py",
         "line": 209,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
       "id": "F0103",
       "area": "database",
-      "text": "database version 160, schema 2, generated 2026-12-27T22:15:34Z, 836367 bytes, sha256 79409993bff925434d75dbb54074daa070b9995abec128d0603ee7de62efb3dd",
+      "text": "database version 161, schema 2, generated 2026-12-28T06:30:12Z, 845775 bytes, sha256 969a675182d710b808d9230d279b7d63dedb2e58dac682505af782b6f45a3b39",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
       "id": "F0104",
       "area": "database",
-      "text": "record counts: hashes=4315, packages=615, certs=473, domains=8415, entry_names=7, patterns=0, rules=9",
+      "text": "record counts: hashes=4417, packages=615, certs=473, domains=8433, entry_names=7, patterns=0, rules=9",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "av-db.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1361,12 +1361,12 @@
       "area": "database",
       "text": "checksum checks: {\"manifest\":true,\"size\":true,\"checksums_txt\":true}",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "checksums.txt",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1374,25 +1374,25 @@
       "area": "database",
       "text": "signature checks by node:crypto: ECDSA=valid, ML-DSA-65=valid",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
       "id": "F0107",
       "area": "database",
-      "text": "source MalwareBazaar: status=ok, count=112",
+      "text": "source MalwareBazaar: status=ok, count=196",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1400,25 +1400,25 @@
       "area": "database",
       "text": "source stalkerware-indicators: status=ok, count=5245",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
       "id": "F0109",
       "area": "database",
-      "text": "source ThreatFox: status=ok, count=1073",
+      "text": "source ThreatFox: status=ok, count=1027",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1426,12 +1426,12 @@
       "area": "database",
       "text": "source ai-intel: status=empty, count=0",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1439,25 +1439,25 @@
       "area": "database",
       "text": "source custom.json: status=ok, count=0",
       "confidence": "parsed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
       "id": "F0112",
       "area": "database",
-      "text": "compared with version 159: hashes +23/-0, domains +12/-0",
+      "text": "compared with version 160: hashes +102/-0, domains +18/-0",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "av-db.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1465,12 +1465,12 @@
       "area": "database",
       "text": "asset bundled on main is version 1 with 0 hashes and 0 domains; the database inside a built APK is unknown until the APK is inspected",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "app/src/main/assets/av-db.json",
         "line": null,
         "branch": "main",
-        "commit": "8c453fffa2b76f6e25dc27404802489efdfab7df"
+        "commit": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7"
       }
     },
     {
@@ -1478,12 +1478,12 @@
       "area": "database",
       "text": "issue: source ai-intel: empty",
       "confidence": "verified",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "manifest.json",
         "line": null,
         "branch": "av-db",
-        "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b"
+        "commit": "b41b082651b6628d7f48c618528a958ac98c08f7"
       }
     },
     {
@@ -1491,7 +1491,7 @@
       "area": "model",
       "text": "ML model report (self-reported by the training pipeline): benign=1100, malware=488, test_auc=0.9990984899707009, tpr=0.9310344827586207, fpr=0.006535947712418301, published=true",
       "confidence": "claimed",
-      "date": "2026-12-27T22:39:25.031Z",
+      "date": "2026-12-28T07:25:00.253Z",
       "source": {
         "path": "report.json",
         "line": null,
@@ -1553,6 +1553,7 @@
     "app/src/main/java/app/payesh/ProtectionCards.kt": 102,
     "app/src/main/java/app/payesh/QuarantineUi.kt": 344,
     "app/src/main/java/app/payesh/Secrets.kt": 80,
+    "app/src/main/java/app/payesh/SecurityReport.kt": 56,
     "app/src/main/java/app/payesh/Sniff.kt": 109,
     "app/src/main/java/app/payesh/Splash.kt": 74,
     "app/src/main/java/app/payesh/SysMonitor.kt": 270,
