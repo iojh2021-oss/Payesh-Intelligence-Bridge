@@ -1,11 +1,11 @@
 # گزارش PIB
-زمان: 2026-12-28T07:25:00.253Z
+زمان: 2026-12-28T22:59:34.914Z
 وضعیت: **attention**
 
 | شاخه | SHA | تاریخ commit | پیام |
 |---|---|---|---|
 | main | 7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7 | 2026-12-28T07:00:32+03:30 | گزارش امنیتی |
-| av-db | b41b082651b6628d7f48c618528a958ac98c08f7 | 2026-12-28T06:30:12Z | Update AV database |
+| av-db | 7bd035af4156d34819086c7fed6df2036b01a330 | 2026-12-28T22:27:16Z | Update AV database |
 | ml-model | bfeb8e871809303d5166dac2e432e0cae90d1fdc | 2026-12-13T19:22:17Z | Publish model |
 
 ## موارد توقف
@@ -17,31 +17,31 @@
 ## دیتابیس تهدید (av-db)
 | فیلد | مقدار |
 |---|---|
-| version | 161 |
+| version | 162 |
 | schema | 2 |
-| generated | 2026-12-28T06:30:12Z |
+| generated | 2026-12-28T22:27:16Z |
 | min_app | 1 |
-| size | 845775 |
-| sha256 | 969a675182d710b808d9230d279b7d63dedb2e58dac682505af782b6f45a3b39 |
+| size | 858344 |
+| sha256 | 2f1fde5d230b4c31db33ccafa1e0be891c30c33c681e70045ac22d00898ef217 |
 | checksum | {"manifest":true,"size":true,"checksums_txt":true} |
 | ECDSA | valid |
 | ML-DSA-65 | valid |
 
 | دسته | تعداد | افزوده | حذف‌شده | نادیده در اپ |
 |---|---|---|---|---|
-| hashes | 4417 | 102 | 0 | 0 |
+| hashes | 4504 | 87 | 0 | 0 |
 | packages | 615 | 0 | 0 | 0 |
 | certs | 473 | 0 | 0 | 0 |
-| domains | 8433 | 18 | 0 | 0 |
+| domains | 8580 | 147 | 0 | 0 |
 | entry_names | 7 | 0 | 0 | 0 |
 | patterns | 0 | 0 | 0 | 0 |
 | rules | 9 | 0 | 0 | — |
 
 | منبع | وضعیت | تعداد |
 |---|---|---|
-| MalwareBazaar | ok | 196 |
+| MalwareBazaar | ok | 252 |
 | stalkerware-indicators | ok | 5245 |
-| ThreatFox | ok | 1027 |
+| ThreatFox | ok | 1109 |
 | ai-intel | empty | 0 |
 | custom.json | ok | 0 |
 
@@ -52,8 +52,7 @@ asset روی main: نسخهٔ 1 (متفاوت از دیتابیس live). محت�
 ارقام خوداظهاری pipeline: AUC=0.9990984899707009, TPR=0.9310344827586207, FPR=0.006535947712418301
 
 ## تغییرات main نسبت به تحلیل قبلی
-- M app/src/main/java/app/payesh/ProtectionCards.kt — حساس: Kotlin source
-- A app/src/main/java/app/payesh/SecurityReport.kt — حساس: Kotlin source
+- موردی نیست
 
 ## workflowها
 | فایل | مجوز write | cron | secretها | continue-on-error (خط) | actionهای بدون SHA |

@@ -1,31 +1,6 @@
 {
-  "from": "8c453fffa2b76f6e25dc27404802489efdfab7df",
+  "from": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
   "to": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
-  "files": [
-    {
-      "status": "M",
-      "path": "app/src/main/java/app/payesh/ProtectionCards.kt",
-      "sensitive": "Kotlin source"
-    },
-    {
-      "status": "A",
-      "path": "app/src/main/java/app/payesh/SecurityReport.kt",
-      "sensitive": "Kotlin source"
-    }
-  ],
-  "commits": [
-    {
-      "sha": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
-      "subject": "گزارش امنیتی"
-    },
-    {
-      "sha": "fa7ad71361db4f47c1413af9b93e27bb801c3640",
-      "subject": "Revert \"رفع بیلد و گزارش امنیتی\""
-    },
-    {
-      "sha": "27cc6321a5edb8f7ae8e066f3930a6d6915c4a3e",
-      "subject": "رفع بیلد و گزارش امنیتی"
-    }
-  ],
-  "rewritten": false
+  "files": [],
+  "commits": []
 }

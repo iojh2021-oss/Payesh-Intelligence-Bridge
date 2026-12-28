@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4417,
+    "hashes": 4504,
     "packages": 615,
     "certs": 473,
-    "domains": 8433,
+    "domains": 8580,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 196,
-      "new": 102
+      "count": 252,
+      "new": 86
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1027,
-      "history": 7574
+      "count": 1109,
+      "history": 7592
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 161,
-  "generated": "2026-12-28T06:30:12Z",
+  "version": 162,
+  "generated": "2026-12-28T22:27:16Z",
   "min_app": 1,
-  "size": 845775,
-  "sha256": "969a675182d710b808d9230d279b7d63dedb2e58dac682505af782b6f45a3b39",
+  "size": 858344,
+  "sha256": "2f1fde5d230b4c31db33ccafa1e0be891c30c33c681e70045ac22d00898ef217",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4417,
+    "hashes": 4504,
     "packages": 615,
     "certs": 473,
-    "domains": 8433,
+    "domains": 8580,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "b41b082651b6628d7f48c618528a958ac98c08f7",
+  "commit": "7bd035af4156d34819086c7fed6df2036b01a330",
   "previous": {
-    "commit": "babacb5f1a8ccfbdf68dac48dd095c4ff2ae4c2b",
-    "version": 160,
+    "commit": "b41b082651b6628d7f48c618528a958ac98c08f7",
+    "version": 161,
     "diff": {
       "hashes": {
-        "before": 4315,
-        "after": 4417,
-        "added": 102,
+        "before": 4417,
+        "after": 4504,
+        "added": 87,
         "removed": 0,
         "sample_added": [
-          "7154f02bc13769a64a72f28f9289e5e7ec401c15848e72bc5314a307e09b289c",
-          "1b8f6d338c75f7f62a2701d02618d19c906f930c1c10c18deb7fec675b96539c",
-          "30f42000080d58c2da238907cbe2f3edd4dc3793e42afdfbf78cfa04b572a27b",
-          "0146f164c3ad1de7bf9e26781a7f12506ad42de7054e235be3c153490270d497",
-          "14096ea17693f46a0f27ffc28030182d200850ab41f64cbbecbc36a3a55e6179"
+          "5d1ca608256bf9587e9e8bfa899681bcce31adb017bc4b30896a689f481d827f",
+          "60881e94e618a15a9db7447302ac8009150f2fe59ef49a63cc5eac1bff858852",
+          "8f3154b8d325be9ca63f0a2908040722f3404a0a644fd70b110a62c33cd88f3f",
+          "e578efd8dd48a5ca1224f636c4cdc7b67812265d250cd4a9dec817193d3f11d9",
+          "0bd791aa661891a4461829980067b98a9930b9269e7e94a4db6da21433ad4531"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 8415,
-        "after": 8433,
-        "added": 18,
+        "before": 8433,
+        "after": 8580,
+        "added": 147,
         "removed": 0,
         "sample_added": [
-          "mm.douyinguskiiif.com",
-          "jekml.site",
-          "french-community.club",
-          "bs.laifalai.com",
-          "hajimihuima.com"
+          "ms.bukitjos.org",
+          "alphaalphaalphaalphaalphaalpha.duckdns.org",
+          "handsomegay.cv",
+          "saltlake.to",
+          "by.bukitjos.org"
         ],
         "sample_removed": [],
         "alert": false

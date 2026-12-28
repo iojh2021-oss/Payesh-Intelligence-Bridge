@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "taken_at": "2026-12-28T07:25:00.253Z",
+  "taken_at": "2026-12-28T22:59:34.914Z",
   "source": "https://github.com/iojh2021-oss/payesh",
   "main": {
     "branch": "main",
@@ -10,8 +10,8 @@
   },
   "db": {
     "branch": "av-db",
-    "sha": "b41b082651b6628d7f48c618528a958ac98c08f7",
-    "date": "2026-12-28T06:30:12Z",
+    "sha": "7bd035af4156d34819086c7fed6df2036b01a330",
+    "date": "2026-12-28T22:27:16Z",
     "subject": "Update AV database"
   },
   "model": {
