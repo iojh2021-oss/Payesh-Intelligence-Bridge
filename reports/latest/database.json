@@ -6,7 +6,7 @@
   "signatures": {
     "ecdsa": {
       "status": "valid",
-      "bytes": 71
+      "bytes": 70
     },
     "mldsa65": {
       "status": "valid",
@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4504,
+    "hashes": 4506,
     "packages": 615,
     "certs": 473,
-    "domains": 8580,
+    "domains": 8840,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 252,
-      "new": 86
+      "count": 240,
+      "new": 2
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1109,
-      "history": 7592
+      "count": 1348,
+      "history": 7739
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 162,
-  "generated": "2026-12-28T22:27:16Z",
+  "version": 163,
+  "generated": "2026-12-29T07:05:14Z",
   "min_app": 1,
-  "size": 858344,
-  "sha256": "2f1fde5d230b4c31db33ccafa1e0be891c30c33c681e70045ac22d00898ef217",
+  "size": 871331,
+  "sha256": "d2d0f768ab421f3f8eed2bd01c02d570c1ed073d012ddd6846e240d3a63c4afb",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4504,
+    "hashes": 4506,
     "packages": 615,
     "certs": 473,
-    "domains": 8580,
+    "domains": 8840,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,19 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "7bd035af4156d34819086c7fed6df2036b01a330",
+  "commit": "aea59009c2e50292ab2118a250afdb69fbacb010",
   "previous": {
-    "commit": "b41b082651b6628d7f48c618528a958ac98c08f7",
-    "version": 161,
+    "commit": "7bd035af4156d34819086c7fed6df2036b01a330",
+    "version": 162,
     "diff": {
       "hashes": {
-        "before": 4417,
-        "after": 4504,
-        "added": 87,
+        "before": 4504,
+        "after": 4506,
+        "added": 2,
         "removed": 0,
         "sample_added": [
-          "5d1ca608256bf9587e9e8bfa899681bcce31adb017bc4b30896a689f481d827f",
-          "60881e94e618a15a9db7447302ac8009150f2fe59ef49a63cc5eac1bff858852",
-          "8f3154b8d325be9ca63f0a2908040722f3404a0a644fd70b110a62c33cd88f3f",
-          "e578efd8dd48a5ca1224f636c4cdc7b67812265d250cd4a9dec817193d3f11d9",
-          "0bd791aa661891a4461829980067b98a9930b9269e7e94a4db6da21433ad4531"
+          "7e187420ff4789321caa2dcf891c54736794740ff6257b9fa7f16f0fba791bac",
+          "5fce625c5e0dd7fe2e83849f8f886e05561724863b1d4dca8113bf8c444b006d"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +115,16 @@
         "alert": false
       },
       "domains": {
-        "before": 8433,
-        "after": 8580,
-        "added": 147,
+        "before": 8580,
+        "after": 8840,
+        "added": 260,
         "removed": 0,
         "sample_added": [
-          "ms.bukitjos.org",
-          "alphaalphaalphaalphaalphaalpha.duckdns.org",
-          "handsomegay.cv",
-          "saltlake.to",
-          "by.bukitjos.org"
+          "factorynew-keghre.mom",
+          "ws.buktijos.org",
+          "n.qq988.org",
+          "bloxstrap.club",
+          "d8.buktijos.org"
         ],
         "sample_removed": [],
         "alert": false
