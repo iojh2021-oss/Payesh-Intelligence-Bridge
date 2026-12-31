@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4692,
+    "hashes": 4705,
     "packages": 615,
     "certs": 473,
-    "domains": 9484,
+    "domains": 9526,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 188,
-      "new": 72
+      "count": 193,
+      "new": 10
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1415,
-      "history": 8385
+      "count": 1439,
+      "history": 8643
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 166,
-  "generated": "2026-12-30T19:30:31Z",
+  "version": 167,
+  "generated": "2026-12-31T06:19:37Z",
   "min_app": 1,
-  "size": 917960,
-  "sha256": "36acbf2a847e109fa6f7b6a8d38812528093a78400ee4152b7fa5035f6c43c9d",
+  "size": 921587,
+  "sha256": "6ac703ee63d610461294168688f112ec8d933c7378fc89a6aef6d59209d374d0",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4692,
+    "hashes": 4705,
     "packages": 615,
     "certs": 473,
-    "domains": 9484,
+    "domains": 9526,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "b123157ac0b2ec11329e1589e0107e2049b4560d",
+  "commit": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
   "previous": {
-    "commit": "42a248a461f5366fcc1a33d732b2d777d6cef2c8",
-    "version": 165,
+    "commit": "b123157ac0b2ec11329e1589e0107e2049b4560d",
+    "version": 166,
     "diff": {
       "hashes": {
-        "before": 4619,
-        "after": 4692,
-        "added": 73,
+        "before": 4692,
+        "after": 4705,
+        "added": 13,
         "removed": 0,
         "sample_added": [
-          "bbc9f3571e5c297ede1188f6263b7b46f7847a2d5632a36bde52686ac0f425f4",
-          "57aab1fd470e902dc8c980fab55281b0f3241518d1a2f70f76fbee435192de2f",
-          "cb6444e863f2eda93a9125aa9a48277d6057b080e5b519bc38c9e7f63052edb3",
-          "2f8522d99b79a51ee2554678405f69315baf1603184cc60f2e955eac9a0e8372",
-          "0167fa4151196d2a9faea4557efcf0d353cf54ff2b4cf9383d6ef8fadbdeb405"
+          "ef3bdc5780033bf3274a45d68f1c2b32e2ca5ca85bc4dbeac3d29d90a07175b9",
+          "fa7c876c44cf4aaa1c66b76c98a17856a2af64e32b870701b3ef4008a2f31c48",
+          "b9b1e3a0389aeda42de384ec84d49cf48488732629c6d83acd7de875793f1083",
+          "09b191ba17da9aa1a88ecf3dd331aebddaf9b57297debc1c18d43b57eca5e079",
+          "d12d8ed4b7df954c798fe461a9b20e38f8c271a73d0e697c7e8cf5209d3ba11f"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 9226,
-        "after": 9484,
-        "added": 258,
+        "before": 9484,
+        "after": 9526,
+        "added": 42,
         "removed": 0,
         "sample_added": [
-          "buntotogel.org",
-          "sq.buntotogel.org",
-          "ez.brudaltoto.org",
-          "monbeauty.org",
-          "isnadboy.com"
+          "hs.buntut99.net",
+          "likingdropout.site",
+          "js.buntut99.net",
+          "joprofqalqnj5auzha7g6ziapkfv4fy4bp64nheiebnuittlslxxahqd.onion",
+          "etkltu3tnwqw3ckuxyhbytpowo7gahngphswcyzfakiozf7pnpfpplid.onion"
         ],
         "sample_removed": [],
         "alert": false

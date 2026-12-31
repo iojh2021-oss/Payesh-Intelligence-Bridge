@@ -340,5 +340,43 @@
     "confidence": "verified",
     "status": "checked",
     "created_at": "2026-12-30T19:54:24.588Z"
+  },
+  {
+    "id": "e86d9a83aad91362db62a4c505a8f328d60c38496e7ae04eed0b057d36a2a9d8",
+    "kind": "snapshot",
+    "data": {
+      "main": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+      "db": "10dd7509b0c1358ce973d1cfa444fd41dce143bd"
+    },
+    "source": "pipeline",
+    "commit_sha": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+    "db_version": 167,
+    "task_id": null,
+    "confidence": "verified",
+    "status": "attention",
+    "created_at": "2026-12-31T07:22:00.446Z"
+  },
+  {
+    "id": "598046f877da98d928cde1360488522fc1ec3fabd3604c9d8c0d951716f55973",
+    "kind": "db-version",
+    "data": {
+      "sha256": "6ac703ee63d610461294168688f112ec8d933c7378fc89a6aef6d59209d374d0",
+      "counts": {
+        "hashes": 4705,
+        "packages": 615,
+        "certs": 473,
+        "domains": 9526,
+        "entry_names": 7,
+        "patterns": 0,
+        "rules": 9
+      }
+    },
+    "source": "pipeline",
+    "commit_sha": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
+    "db_version": 167,
+    "task_id": null,
+    "confidence": "verified",
+    "status": "checked",
+    "created_at": "2026-12-31T07:22:00.446Z"
   }
 ]

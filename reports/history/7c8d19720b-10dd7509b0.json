@@ -1,0 +1,216 @@
+{
+  "snapshot": {
+    "schema": 1,
+    "taken_at": "2026-12-31T07:22:00.428Z",
+    "source": "https://github.com/iojh2021-oss/payesh",
+    "main": {
+      "branch": "main",
+      "sha": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+      "date": "2026-12-28T07:00:32+03:30",
+      "subject": "گزارش امنیتی"
+    },
+    "db": {
+      "branch": "av-db",
+      "sha": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
+      "date": "2026-12-31T06:19:37Z",
+      "subject": "Update AV database"
+    },
+    "model": {
+      "branch": "ml-model",
+      "sha": "bfeb8e871809303d5166dac2e432e0cae90d1fdc",
+      "date": "2026-12-13T19:22:17Z",
+      "subject": "Publish model"
+    },
+    "status": "attention",
+    "halt": [],
+    "attention": [
+      "source ai-intel: empty"
+    ],
+    "file_count": 112
+  },
+  "changes": {
+    "from": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+    "to": "7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7",
+    "files": [],
+    "commits": []
+  },
+  "database": {
+    "problems": [],
+    "warnings": [
+      "source ai-intel: empty"
+    ],
+    "signatures": {
+      "ecdsa": {
+        "status": "valid",
+        "bytes": 71
+      },
+      "mldsa65": {
+        "status": "valid",
+        "bytes": 3309
+      }
+    },
+    "counts": {
+      "hashes": 4705,
+      "packages": 615,
+      "certs": 473,
+      "domains": 9526,
+      "entry_names": 7,
+      "patterns": 0,
+      "rules": 9
+    },
+    "sources": [
+      {
+        "name": "MalwareBazaar",
+        "status": "ok",
+        "count": 193,
+        "new": 10
+      },
+      {
+        "name": "stalkerware-indicators",
+        "status": "ok",
+        "count": 5245
+      },
+      {
+        "name": "ThreatFox",
+        "status": "ok",
+        "count": 1439,
+        "history": 8643
+      },
+      {
+        "name": "ai-intel",
+        "status": "empty",
+        "count": 0
+      },
+      {
+        "name": "custom.json",
+        "status": "ok",
+        "count": 0
+      }
+    ],
+    "schema": 2,
+    "version": 167,
+    "generated": "2026-12-31T06:19:37Z",
+    "min_app": 1,
+    "size": 921587,
+    "sha256": "6ac703ee63d610461294168688f112ec8d933c7378fc89a6aef6d59209d374d0",
+    "checksum": {
+      "manifest": true,
+      "size": true,
+      "checksums_txt": true
+    },
+    "manifest_counts": {
+      "hashes": 4705,
+      "packages": 615,
+      "certs": 473,
+      "domains": 9526,
+      "entry_names": 7,
+      "patterns": 0,
+      "rules": 9
+    },
+    "app_parser_dropped": {
+      "hashes": 0,
+      "packages": 0,
+      "certs": 0,
+      "domains": 0,
+      "entry_names": 0,
+      "patterns": 0
+    },
+    "commit": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
+    "previous": {
+      "commit": "b123157ac0b2ec11329e1589e0107e2049b4560d",
+      "version": 166,
+      "diff": {
+        "hashes": {
+          "before": 4692,
+          "after": 4705,
+          "added": 13,
+          "removed": 0,
+          "sample_added": [
+            "ef3bdc5780033bf3274a45d68f1c2b32e2ca5ca85bc4dbeac3d29d90a07175b9",
+            "fa7c876c44cf4aaa1c66b76c98a17856a2af64e32b870701b3ef4008a2f31c48",
+            "b9b1e3a0389aeda42de384ec84d49cf48488732629c6d83acd7de875793f1083",
+            "09b191ba17da9aa1a88ecf3dd331aebddaf9b57297debc1c18d43b57eca5e079",
+            "d12d8ed4b7df954c798fe461a9b20e38f8c271a73d0e697c7e8cf5209d3ba11f"
+          ],
+          "sample_removed": [],
+          "alert": false
+        },
+        "packages": {
+          "before": 615,
+          "after": 615,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "certs": {
+          "before": 473,
+          "after": 473,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "domains": {
+          "before": 9484,
+          "after": 9526,
+          "added": 42,
+          "removed": 0,
+          "sample_added": [
+            "hs.buntut99.net",
+            "likingdropout.site",
+            "js.buntut99.net",
+            "joprofqalqnj5auzha7g6ziapkfv4fy4bp64nheiebnuittlslxxahqd.onion",
+            "etkltu3tnwqw3ckuxyhbytpowo7gahngphswcyzfakiozf7pnpfpplid.onion"
+          ],
+          "sample_removed": [],
+          "alert": false
+        },
+        "entry_names": {
+          "before": 7,
+          "after": 7,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "patterns": {
+          "before": 0,
+          "after": 0,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        },
+        "rules": {
+          "before": 9,
+          "after": 9,
+          "added": 0,
+          "removed": 0,
+          "sample_added": [],
+          "sample_removed": [],
+          "alert": false
+        }
+      }
+    },
+    "bundled_asset": {
+      "version": 1,
+      "updated": "2026-10-21T03:17:19Z",
+      "counts": {
+        "hashes": 0,
+        "packages": 0,
+        "certs": 0,
+        "domains": 0,
+        "entry_names": 7,
+        "patterns": 0,
+        "rules": 9
+      },
+      "same_as_live": false,
+      "note": "Asset on the main branch. A built APK may contain a different database (the CI bundling step is best-effort); inspect the APK to know."
+    }
+  }
+}
