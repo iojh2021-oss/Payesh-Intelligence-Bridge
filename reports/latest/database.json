@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4705,
+    "hashes": 4845,
     "packages": 615,
     "certs": 473,
-    "domains": 9526,
+    "domains": 9565,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 193,
-      "new": 10
+      "count": 275,
+      "new": 132
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1439,
-      "history": 8643
+      "count": 1243,
+      "history": 8685
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 167,
-  "generated": "2026-12-31T06:19:37Z",
+  "version": 168,
+  "generated": "2026-12-31T19:50:07Z",
   "min_app": 1,
-  "size": 921587,
-  "sha256": "6ac703ee63d610461294168688f112ec8d933c7378fc89a6aef6d59209d374d0",
+  "size": 934232,
+  "sha256": "9e9388b4cf6027187cff7731233d02aff80147d0329e2a9c7b0213b6e504d0fb",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4705,
+    "hashes": 4845,
     "packages": 615,
     "certs": 473,
-    "domains": 9526,
+    "domains": 9565,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
+  "commit": "4710589f6535b9a86f6643649733a346cbd95563",
   "previous": {
-    "commit": "b123157ac0b2ec11329e1589e0107e2049b4560d",
-    "version": 166,
+    "commit": "10dd7509b0c1358ce973d1cfa444fd41dce143bd",
+    "version": 167,
     "diff": {
       "hashes": {
-        "before": 4692,
-        "after": 4705,
-        "added": 13,
+        "before": 4705,
+        "after": 4845,
+        "added": 140,
         "removed": 0,
         "sample_added": [
-          "ef3bdc5780033bf3274a45d68f1c2b32e2ca5ca85bc4dbeac3d29d90a07175b9",
-          "fa7c876c44cf4aaa1c66b76c98a17856a2af64e32b870701b3ef4008a2f31c48",
-          "b9b1e3a0389aeda42de384ec84d49cf48488732629c6d83acd7de875793f1083",
-          "09b191ba17da9aa1a88ecf3dd331aebddaf9b57297debc1c18d43b57eca5e079",
-          "d12d8ed4b7df954c798fe461a9b20e38f8c271a73d0e697c7e8cf5209d3ba11f"
+          "3e7e31144ca525b259483fb8b9f029931b2ce976bfdc07c74d2cde3491f8302e",
+          "9098646597023c3739589fb7566ca23679c64d7119fa432dd2792b1dd87ca45d",
+          "c47db4e2739f2a509ed54ebf969b5462b1800c9cc7a215069042bd69aacce873",
+          "c2b7fe3c1e286c709fe0a47121c099fa402b658524dcc99b7e87abe9a502224a",
+          "a6c89e669d33c1beed4c2a05eeb47433b67ce244d6380408653df39b7094b8f2"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 9484,
-        "after": 9526,
-        "added": 42,
+        "before": 9526,
+        "after": 9565,
+        "added": 39,
         "removed": 0,
         "sample_added": [
-          "hs.buntut99.net",
-          "likingdropout.site",
-          "js.buntut99.net",
-          "joprofqalqnj5auzha7g6ziapkfv4fy4bp64nheiebnuittlslxxahqd.onion",
-          "etkltu3tnwqw3ckuxyhbytpowo7gahngphswcyzfakiozf7pnpfpplid.onion"
+          "z5h.bustoto88.com",
+          "xl.bula777.org",
+          "ut.burungjp.org",
+          "ku.burungjp.org",
+          "minishotx.top"
         ],
         "sample_removed": [],
         "alert": false
