@@ -1,12 +1,12 @@
 # گزارش PIB
-زمان: 2027-01-01T07:39:18.554Z
+زمان: 2027-01-01T20:29:45.179Z
 وضعیت: **attention**
 
 | شاخه | SHA | تاریخ commit | پیام |
 |---|---|---|---|
 | main | 7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7 | 2026-12-28T07:00:32+03:30 | گزارش امنیتی |
-| av-db | ede7abb4ecb4b6c568189cc2e5a09be5be1254ff | 2027-01-01T06:53:09Z | Update AV database |
-| ml-model | bfeb8e871809303d5166dac2e432e0cae90d1fdc | 2026-12-13T19:22:17Z | Publish model |
+| av-db | 6600aa5ccb284494b10e5e3f0c03a8e0d68af335 | 2027-01-01T19:51:40Z | Update AV database |
+| ml-model | fb04f3484085b05cea8db6a53098f48fa25c8a50 | 2027-01-01T13:58:44Z | Publish model |
 
 ## موارد توقف
 - موردی نیست
@@ -17,31 +17,31 @@
 ## دیتابیس تهدید (av-db)
 | فیلد | مقدار |
 |---|---|
-| version | 169 |
+| version | 170 |
 | schema | 2 |
-| generated | 2027-01-01T06:53:09Z |
+| generated | 2027-01-01T19:51:40Z |
 | min_app | 1 |
-| size | 953442 |
-| sha256 | a8f13ba47ae8d521366ac7794c64271b447c94f5e902f26cc40ff51acdc5355a |
+| size | 969991 |
+| sha256 | 1d41602d16dccc2a66a1ca2b3f37a5040e029ee96c355c6bae14d1d3aa13650e |
 | checksum | {"manifest":true,"size":true,"checksums_txt":true} |
 | ECDSA | valid |
 | ML-DSA-65 | valid |
 
 | دسته | تعداد | افزوده | حذف‌شده | نادیده در اپ |
 |---|---|---|---|---|
-| hashes | 4986 | 141 | 0 | 0 |
+| hashes | 5100 | 114 | 0 | 0 |
 | packages | 615 | 0 | 0 | 0 |
 | certs | 473 | 0 | 0 | 0 |
-| domains | 9715 | 150 | 0 | 0 |
+| domains | 9878 | 163 | 0 | 0 |
 | entry_names | 7 | 0 | 0 | 0 |
 | patterns | 0 | 0 | 0 | 0 |
 | rules | 9 | 0 | 0 | — |
 
 | منبع | وضعیت | تعداد |
 |---|---|---|
-| MalwareBazaar | ok | 361 |
+| MalwareBazaar | ok | 402 |
 | stalkerware-indicators | ok | 5245 |
-| ThreatFox | ok | 1377 |
+| ThreatFox | ok | 1383 |
 | ai-intel | empty | 0 |
 | custom.json | ok | 0 |
 
@@ -49,7 +49,7 @@ asset روی main: نسخهٔ 1 (متفاوت از دیتابیس live). محت�
 
 ## مدل ML
 امضا: ECDSA=valid، ML-DSA=valid
-ارقام خوداظهاری pipeline: AUC=0.9990984899707009, TPR=0.9310344827586207, FPR=0.006535947712418301
+ارقام خوداظهاری pipeline: AUC=0.9994214971653361, TPR=0.9767441860465116, FPR=0.004975124378109453
 
 ## تغییرات main نسبت به تحلیل قبلی
 - موردی نیست

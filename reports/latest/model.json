@@ -1,7 +1,7 @@
 {
-  "commit": "bfeb8e871809303d5166dac2e432e0cae90d1fdc",
+  "commit": "fb04f3484085b05cea8db6a53098f48fa25c8a50",
   "size": 1455405,
-  "sha256": "1dc99e59640d52f3e499e0d87c342b2494a1fd595ca878890f216972211ba03f",
+  "sha256": "12683d83fc8c04810050e62b1628cdbd410f9dc46e564e2419449d9658987dd5",
   "signatures": {
     "ecdsa": {
       "status": "valid",
@@ -14,20 +14,20 @@
   },
   "report": {
     "vocab_hash": "0ec31f67b756d5ae",
-    "n_benign": 1100,
-    "n_malware": 488,
-    "n_families": 64,
+    "n_benign": 1500,
+    "n_malware": 888,
+    "n_families": 71,
     "published": true,
     "reason": "ok",
-    "val_auc": 0.9912804586717631,
-    "test_auc": 0.9990984899707009,
-    "threshold": 0.8128054738044739,
-    "test_tpr": 0.9310344827586207,
-    "test_fpr": 0.006535947712418301,
-    "n_train": 1178,
-    "n_val": 228,
-    "n_test": 182,
-    "trained_utc": "2026-12-13T19:22:15Z"
+    "val_auc": 0.9943459444366886,
+    "test_auc": 0.9994214971653361,
+    "threshold": 0.9624711275100708,
+    "test_tpr": 0.9767441860465116,
+    "test_fpr": 0.004975124378109453,
+    "n_train": 1796,
+    "n_val": 305,
+    "n_test": 287,
+    "trained_utc": "2027-01-01T13:58:42Z"
   },
   "problems": [],
   "warnings": []

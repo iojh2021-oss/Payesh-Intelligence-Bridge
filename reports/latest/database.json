@@ -6,7 +6,7 @@
   "signatures": {
     "ecdsa": {
       "status": "valid",
-      "bytes": 72
+      "bytes": 71
     },
     "mldsa65": {
       "status": "valid",
@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 4986,
+    "hashes": 5100,
     "packages": 615,
     "certs": 473,
-    "domains": 9715,
+    "domains": 9878,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 361,
-      "new": 141
+      "count": 402,
+      "new": 113
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1377,
-      "history": 8724
+      "count": 1383,
+      "history": 8874
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 169,
-  "generated": "2027-01-01T06:53:09Z",
+  "version": 170,
+  "generated": "2027-01-01T19:51:40Z",
   "min_app": 1,
-  "size": 953442,
-  "sha256": "a8f13ba47ae8d521366ac7794c64271b447c94f5e902f26cc40ff51acdc5355a",
+  "size": 969991,
+  "sha256": "1d41602d16dccc2a66a1ca2b3f37a5040e029ee96c355c6bae14d1d3aa13650e",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 4986,
+    "hashes": 5100,
     "packages": 615,
     "certs": 473,
-    "domains": 9715,
+    "domains": 9878,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,22 +79,22 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "ede7abb4ecb4b6c568189cc2e5a09be5be1254ff",
+  "commit": "6600aa5ccb284494b10e5e3f0c03a8e0d68af335",
   "previous": {
-    "commit": "4710589f6535b9a86f6643649733a346cbd95563",
-    "version": 168,
+    "commit": "ede7abb4ecb4b6c568189cc2e5a09be5be1254ff",
+    "version": 169,
     "diff": {
       "hashes": {
-        "before": 4845,
-        "after": 4986,
-        "added": 141,
+        "before": 4986,
+        "after": 5100,
+        "added": 114,
         "removed": 0,
         "sample_added": [
-          "3db7b4cdcb5d3d8cdf03835547ad0d29e55408f296ce651274ade9163987cf31",
-          "1da0a3809f4a394fca2fb2023a8c988f6a18460a421af73a0bab272089302125",
-          "6652ad5f5ac74d8637877cf155fafc5417924e7b9b28b3f5a7e0e60e6746c1e6",
-          "4a60760b50af22bceb48ad540a96a7268514a01f2a8fc4e9a07729713100c98c",
-          "f3352fdf1ce82869d99acda75a373cf6990d006645da3f1edb491326e5c47ef1"
+          "901177805781ae43283f213a7ee992635e5f4e71aa65b455efdad902a29b31af",
+          "c32dc0063323731e49525934eb30491ad1786942304da96abbe36e047b37f5c4",
+          "a3a97362694c5b447979383b11e642a8670833a403ac8be83843e00f5b63fe39",
+          "122bb54b6c35577be73cb89573f2e1dbc53b0496e404db023237a31792acc141",
+          "d2a3461b66456c7844b9c03139e47bdecc879f5b0bebe6b675770773ca795247"
         ],
         "sample_removed": [],
         "alert": false
@@ -118,16 +118,16 @@
         "alert": false
       },
       "domains": {
-        "before": 9565,
-        "after": 9715,
-        "added": 150,
+        "before": 9715,
+        "after": 9878,
+        "added": 163,
         "removed": 0,
         "sample_added": [
-          "ku.butikjitualternatif.org",
-          "cmd1.cmd-230812.ru",
-          "ivtiwj.cc",
-          "bn.ijnuesd.com",
-          "d5.butikjitualternatif.org"
+          "qs.buy888.org",
+          "sis76.org",
+          "m.sis76.org",
+          "relay.wanderplay.work",
+          "health.orchardtools.today"
         ],
         "sample_removed": [],
         "alert": false
