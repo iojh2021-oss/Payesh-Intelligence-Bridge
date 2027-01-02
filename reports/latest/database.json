@@ -6,7 +6,7 @@
   "signatures": {
     "ecdsa": {
       "status": "valid",
-      "bytes": 71
+      "bytes": 72
     },
     "mldsa65": {
       "status": "valid",
@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 5184,
+    "hashes": 5231,
     "packages": 616,
     "certs": 477,
-    "domains": 9901,
+    "domains": 10160,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,8 +26,8 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 474,
-      "new": 81
+      "count": 460,
+      "new": 47
     },
     {
       "name": "stalkerware-indicators",
@@ -37,8 +37,8 @@
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1395,
-      "history": 9037
+      "count": 1512,
+      "history": 9055
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 171,
-  "generated": "2027-01-02T06:11:07Z",
+  "version": 172,
+  "generated": "2027-01-02T13:42:54Z",
   "min_app": 1,
-  "size": 978532,
-  "sha256": "f3fa5ecc9a43a072dbf80c86387cd75f2f47eddcefdbfd6b7f5517da7fd53b38",
+  "size": 995751,
+  "sha256": "e310fa70185ee1cf35148c2c2e79bb5b1c3d5ce4c41283271f620d0297b2f172",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 5184,
+    "hashes": 5231,
     "packages": 616,
     "certs": 477,
-    "domains": 9901,
+    "domains": 10160,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,62 +79,55 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "6c68b78510e9e6690c55b02c4803616c3c46b56a",
+  "commit": "be433127d3fd22dd900b0c65f379e0c98face65b",
   "previous": {
-    "commit": "6600aa5ccb284494b10e5e3f0c03a8e0d68af335",
-    "version": 170,
+    "commit": "6c68b78510e9e6690c55b02c4803616c3c46b56a",
+    "version": 171,
     "diff": {
       "hashes": {
-        "before": 5100,
-        "after": 5184,
-        "added": 84,
+        "before": 5184,
+        "after": 5231,
+        "added": 47,
         "removed": 0,
         "sample_added": [
-          "7dec9e23f10a52cc6cbc15285149f2ccfa69a416e3392c7f666aea56fe871b95",
-          "22063a6bbf7941db539c58920bad8ae7c44fab3a22046568bee2469a69091e41",
-          "dc6180b720133fba0ba04ad342e8cf2bf91dc5a5aaef5e1687edf434140dff11",
-          "d501856fcc6a49c30aee8bd023accff38b68935573d407427229cd49402b98c4",
-          "88c6c16b3bb1bb8021a863940338df0b3a8821b335567274caed606768c6f591"
+          "cc6a7c1bead19091da91e68cd9988f58a4c6e7d25c703dade9198ddf59c375de",
+          "8e52a79b568e2cccc8a2abf9c9e4daf5c44bfec40067d81d1cf949d612747552",
+          "db56786e4204feb069d8d0d5092d1be6221cb61d4323dfd3f3e4b5b5a6d90996",
+          "aeed23fe064ebfcf9e306b41bb03305a0839bf896c33c8dca54743aa12f483b3",
+          "ab9448923c815b8866c00104f1dbc8b422ca3c800ce3d86993e9f41fb81974d8"
         ],
         "sample_removed": [],
         "alert": false
       },
       "packages": {
-        "before": 615,
+        "before": 616,
         "after": 616,
-        "added": 1,
+        "added": 0,
         "removed": 0,
-        "sample_added": [
-          "com.android.core.mntay"
-        ],
+        "sample_added": [],
         "sample_removed": [],
         "alert": false
       },
       "certs": {
-        "before": 473,
+        "before": 477,
         "after": 477,
-        "added": 4,
+        "added": 0,
         "removed": 0,
-        "sample_added": [
-          "56b68386185872b233c454729f3464551d3f9b82",
-          "bfb0c1872c08770ff24c0f982de5bc535dd75585",
-          "7cee1aff4d194a7e0585e1554ae392c19227e77b",
-          "32bdb3c30fe522e8233d7062240250cd10f095a6"
-        ],
+        "sample_added": [],
         "sample_removed": [],
         "alert": false
       },
       "domains": {
-        "before": 9878,
-        "after": 9901,
-        "added": 23,
+        "before": 9901,
+        "after": 10160,
+        "added": 259,
         "removed": 0,
         "sample_added": [
-          "ovh3.hw.cab",
-          "ovh1.refog.com",
-          "app.refog.com",
-          "api.monimaster.com",
-          "mbws.monimaster.com"
+          "yoboklygyd.shop",
+          "yhtbdbugri.shop",
+          "xal.0da.745928.shop",
+          "www.49911.vip",
+          "vql.745928.shop"
         ],
         "sample_removed": [],
         "alert": false

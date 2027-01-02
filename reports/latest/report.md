@@ -1,11 +1,11 @@
 # گزارش PIB
-زمان: 2027-01-02T07:09:07.494Z
+زمان: 2027-01-02T18:43:34.588Z
 وضعیت: **attention**
 
 | شاخه | SHA | تاریخ commit | پیام |
 |---|---|---|---|
 | main | 7c8d19720bda1cfd43ceae6150ee9325ff9fb4a7 | 2026-12-28T07:00:32+03:30 | گزارش امنیتی |
-| av-db | 6c68b78510e9e6690c55b02c4803616c3c46b56a | 2027-01-02T06:11:07Z | Update AV database |
+| av-db | be433127d3fd22dd900b0c65f379e0c98face65b | 2027-01-02T13:42:54Z | Update AV database |
 | ml-model | fb04f3484085b05cea8db6a53098f48fa25c8a50 | 2027-01-01T13:58:44Z | Publish model |
 
 ## موارد توقف
@@ -17,31 +17,31 @@
 ## دیتابیس تهدید (av-db)
 | فیلد | مقدار |
 |---|---|
-| version | 171 |
+| version | 172 |
 | schema | 2 |
-| generated | 2027-01-02T06:11:07Z |
+| generated | 2027-01-02T13:42:54Z |
 | min_app | 1 |
-| size | 978532 |
-| sha256 | f3fa5ecc9a43a072dbf80c86387cd75f2f47eddcefdbfd6b7f5517da7fd53b38 |
+| size | 995751 |
+| sha256 | e310fa70185ee1cf35148c2c2e79bb5b1c3d5ce4c41283271f620d0297b2f172 |
 | checksum | {"manifest":true,"size":true,"checksums_txt":true} |
 | ECDSA | valid |
 | ML-DSA-65 | valid |
 
 | دسته | تعداد | افزوده | حذف‌شده | نادیده در اپ |
 |---|---|---|---|---|
-| hashes | 5184 | 84 | 0 | 0 |
-| packages | 616 | 1 | 0 | 0 |
-| certs | 477 | 4 | 0 | 0 |
-| domains | 9901 | 23 | 0 | 0 |
+| hashes | 5231 | 47 | 0 | 0 |
+| packages | 616 | 0 | 0 | 0 |
+| certs | 477 | 0 | 0 | 0 |
+| domains | 10160 | 259 | 0 | 0 |
 | entry_names | 7 | 0 | 0 | 0 |
 | patterns | 0 | 0 | 0 | 0 |
 | rules | 9 | 0 | 0 | — |
 
 | منبع | وضعیت | تعداد |
 |---|---|---|
-| MalwareBazaar | ok | 474 |
+| MalwareBazaar | ok | 460 |
 | stalkerware-indicators | ok | 5258 |
-| ThreatFox | ok | 1395 |
+| ThreatFox | ok | 1512 |
 | ai-intel | empty | 0 |
 | custom.json | ok | 0 |
 
