@@ -14,10 +14,10 @@
     }
   },
   "counts": {
-    "hashes": 5100,
-    "packages": 615,
-    "certs": 473,
-    "domains": 9878,
+    "hashes": 5184,
+    "packages": 616,
+    "certs": 477,
+    "domains": 9901,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -26,19 +26,19 @@
     {
       "name": "MalwareBazaar",
       "status": "ok",
-      "count": 402,
-      "new": 113
+      "count": 474,
+      "new": 81
     },
     {
       "name": "stalkerware-indicators",
       "status": "ok",
-      "count": 5245
+      "count": 5258
     },
     {
       "name": "ThreatFox",
       "status": "ok",
-      "count": 1383,
-      "history": 8874
+      "count": 1395,
+      "history": 9037
     },
     {
       "name": "ai-intel",
@@ -52,21 +52,21 @@
     }
   ],
   "schema": 2,
-  "version": 170,
-  "generated": "2027-01-01T19:51:40Z",
+  "version": 171,
+  "generated": "2027-01-02T06:11:07Z",
   "min_app": 1,
-  "size": 969991,
-  "sha256": "1d41602d16dccc2a66a1ca2b3f37a5040e029ee96c355c6bae14d1d3aa13650e",
+  "size": 978532,
+  "sha256": "f3fa5ecc9a43a072dbf80c86387cd75f2f47eddcefdbfd6b7f5517da7fd53b38",
   "checksum": {
     "manifest": true,
     "size": true,
     "checksums_txt": true
   },
   "manifest_counts": {
-    "hashes": 5100,
-    "packages": 615,
-    "certs": 473,
-    "domains": 9878,
+    "hashes": 5184,
+    "packages": 616,
+    "certs": 477,
+    "domains": 9901,
     "entry_names": 7,
     "patterns": 0,
     "rules": 9
@@ -79,55 +79,62 @@
     "entry_names": 0,
     "patterns": 0
   },
-  "commit": "6600aa5ccb284494b10e5e3f0c03a8e0d68af335",
+  "commit": "6c68b78510e9e6690c55b02c4803616c3c46b56a",
   "previous": {
-    "commit": "ede7abb4ecb4b6c568189cc2e5a09be5be1254ff",
-    "version": 169,
+    "commit": "6600aa5ccb284494b10e5e3f0c03a8e0d68af335",
+    "version": 170,
     "diff": {
       "hashes": {
-        "before": 4986,
-        "after": 5100,
-        "added": 114,
+        "before": 5100,
+        "after": 5184,
+        "added": 84,
         "removed": 0,
         "sample_added": [
-          "901177805781ae43283f213a7ee992635e5f4e71aa65b455efdad902a29b31af",
-          "c32dc0063323731e49525934eb30491ad1786942304da96abbe36e047b37f5c4",
-          "a3a97362694c5b447979383b11e642a8670833a403ac8be83843e00f5b63fe39",
-          "122bb54b6c35577be73cb89573f2e1dbc53b0496e404db023237a31792acc141",
-          "d2a3461b66456c7844b9c03139e47bdecc879f5b0bebe6b675770773ca795247"
+          "7dec9e23f10a52cc6cbc15285149f2ccfa69a416e3392c7f666aea56fe871b95",
+          "22063a6bbf7941db539c58920bad8ae7c44fab3a22046568bee2469a69091e41",
+          "dc6180b720133fba0ba04ad342e8cf2bf91dc5a5aaef5e1687edf434140dff11",
+          "d501856fcc6a49c30aee8bd023accff38b68935573d407427229cd49402b98c4",
+          "88c6c16b3bb1bb8021a863940338df0b3a8821b335567274caed606768c6f591"
         ],
         "sample_removed": [],
         "alert": false
       },
       "packages": {
         "before": 615,
-        "after": 615,
-        "added": 0,
+        "after": 616,
+        "added": 1,
         "removed": 0,
-        "sample_added": [],
+        "sample_added": [
+          "com.android.core.mntay"
+        ],
         "sample_removed": [],
         "alert": false
       },
       "certs": {
         "before": 473,
-        "after": 473,
-        "added": 0,
+        "after": 477,
+        "added": 4,
         "removed": 0,
-        "sample_added": [],
+        "sample_added": [
+          "56b68386185872b233c454729f3464551d3f9b82",
+          "bfb0c1872c08770ff24c0f982de5bc535dd75585",
+          "7cee1aff4d194a7e0585e1554ae392c19227e77b",
+          "32bdb3c30fe522e8233d7062240250cd10f095a6"
+        ],
         "sample_removed": [],
         "alert": false
       },
       "domains": {
-        "before": 9715,
-        "after": 9878,
-        "added": 163,
+        "before": 9878,
+        "after": 9901,
+        "added": 23,
         "removed": 0,
         "sample_added": [
-          "qs.buy888.org",
-          "sis76.org",
-          "m.sis76.org",
-          "relay.wanderplay.work",
-          "health.orchardtools.today"
+          "ovh3.hw.cab",
+          "ovh1.refog.com",
+          "app.refog.com",
+          "api.monimaster.com",
+          "mbws.monimaster.com"
         ],
         "sample_removed": [],
         "alert": false
